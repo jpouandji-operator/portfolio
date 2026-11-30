@@ -41,7 +41,7 @@ Score each item 1–3 on six criteria. Max: 18. Minimum to develop: 12.
 | A02 | "Egypt Just Closed the Consumer Finance Door" | 16/18 | Queued | |
 | A03 | "The 41% Number That Changes Everything About African VC" | 16/18 | Queued | |
 | A04 | "Kenya Didn't Beat Nigeria. The Naira Did." | 15/18 | Queued | |
-| A05 | "Rwanda Is the Regulatory Hub Nobody Noticed" | 15/18 | Queued | |
+| A05 | "Rwanda Is the Regulatory Hub Nobody Noticed" | 15/18 → 14/18 (rescored 2026-11-30) | [DRAFTED — pending JP review — 2026-11-30] | Draft at `rwanda-fintech-licence-passport-hub/index.html`. Angle: Rwanda is the only node on both passporting deals (Ghana 2025, Kenya 2026), but no publicly documented passported entry yet. Also corrects benchmark R-010 (passport not operational). |
 | A06 | "Ivory Coast Has 23 Deals. Senegal Has Wave." | 15/18 | Queued | |
 | A07 | Pressure Test #1: The Database Architecture | 15/18 | Queued | Different format — operator stress-test piece |
 | A08 | Moniepoint Kenya acquisition (Sumac Microfinance Bank as entry template) | 15/18 | Queued | Memory-only — no source file found; routine must verify primary sources before developing |
@@ -109,6 +109,7 @@ Score each item 1–3 on six criteria. Max: 18. Minimum to develop: 12.
 
 | Date | Change |
 |---|---|
+| 30 Nov 2026 | Routine: A05 drafted (A01 treated as live; A02, A03, A04 treated as drafted in open PRs #5–#19, not on main). |
 | 30 Jun 2026 | File created. Consolidated from GON_Scan_and_Article_Pipeline_v2.md, GON_Master_Session_State_May18.md, GON_Master_Session_State_May25.md. Previous files retired from active use. |
 
 Airtable token rotated — date unknown, confirmed by JP 1 Jul 2026. New token stored in Routine environment.
