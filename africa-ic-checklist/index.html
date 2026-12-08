@@ -363,7 +363,7 @@ footer.contact{margin-top:60px;background:var(--ink);color:var(--paper);padding:
 
   <div class="footnotes">
     <div class="fn"><sup>&#9679;</sup><div><b>How a figure qualifies.</b> Numbers enter the database only if they pass three checks: published within the last two years or flagged as older; specific to the exact country and sector rather than an Africa-wide average; and interpretable, meaning it can be explained in terms of what it means for deploying capital. All three: stored as a verified figure. Two: stored with a stated caveat. One or none: marked directional and never presented as fact.</div></div>
-    <div class="fn"><sup>&#9679;</sup><div><b>Coverage, and how it grows.</b> Senegal, Cote d'Ivoire and Cameroun are deepest because I have worked in them and can explain what a rule means in practice, not just what it says. Kenya, Rwanda, Nigeria and Ghana are covered from the official record. Uganda and Tanzania are thin. The method is deliberately repeatable, so each new market is added the same way rather than requiring a different approach, and the comparisons get sharper with every one.</div></div>
+    <div class="fn"><sup>&#9679;</sup><div><b>Coverage, and how it grows.</b> Cote d'Ivoire and Cameroun are deepest because I have worked in them and can explain what a rule means in practice, not just what it says. Senegal holds the most records: I know how its market works, but from the outside, so its entries rest on the official record. Kenya, Rwanda, Nigeria and Ghana are covered from the official record. Uganda and Tanzania are thin. The method is deliberately repeatable, so each new market is added the same way rather than requiring a different approach, and the comparisons get sharper with every one.</div></div>
   </div>
 
 </div>
@@ -555,7 +555,7 @@ function makeBrief(){
   var caveats=recs.filter(function(r){return (r['Three-Test Status']||'').indexOf('caveat')>-1||tierOf(r)==='b';});
   h+='<div class="doc-sec"><div class="doc-label">Limits of this brief</div><div class="limits">';
   if(caveats.length) h+='<p><b>'+caveats.length+' record'+(caveats.length===1?'':'s')+' carry a caveat.</b> Claims drawn from them are directions to investigate, not inputs to a model.</p>';
-  h+='<p><b>Coverage depth varies by market.</b> Senegal, Cote d\'Ivoire and Cameroun are operator-validated. Other markets are covered from the official record only.</p>';
+  h+='<p><b>Coverage depth varies by market.</b> Cote d\'Ivoire and Cameroun are operator-validated. Senegal and the other markets are covered from the official record.</p>';
   h+='<p><b>This brief covers one of six assessment dimensions.</b> A clean reading here does not offset an unexamined weakness elsewhere.</p>';
   h+='</div></div>';
   h+='</div><div class="doc-foot"><span class="foot-attr">Assembled from the <b>GON Intelligence</b> database by Jean-Philippe Ouandji. Every claim traceable to a named record. Corrections welcome and acted on.</span></div></div>';

@@ -673,8 +673,10 @@ function goBack(){
 // The markets where GON's depth is operator experience rather than published sources.
 // Stated once, here, so the coverage panel is generated from it instead of four
 // hand-written cases that left Egypt reading exactly like Cameroun.
-const OPERATOR_DEPTH=new Set(['Cameroun','Senegal','Ivory Coast','WAEMU','CEMAC',
-  'Mali','Burkina Faso','Benin','Togo','Niger','Guinea','Gabon','Chad','Congo']);
+// Country by country, from JP's own account (8 Dec 2026): markets he has worked in hands-on.
+// Senegal and the other WAEMU and CEMAC members are observed from the outside, not operated.
+const OPERATOR_DEPTH=new Set(['Cameroun','Ivory Coast','WAEMU','CEMAC',
+  'Burkina Faso','Guinea','Gabon','Congo','DRC']);
 
 // ------ GEO / SECTOR EXTRACTION ------
 // Every market held in the base, plus the spellings a reader will actually type.
