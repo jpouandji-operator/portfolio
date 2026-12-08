@@ -10,6 +10,7 @@
 
   <meta property="og:type" content="article" />
   <meta property="og:title" content="What Lucca's Pricing Page Promises, and What Its Reviews Remember" />
+  <meta property="og:site_name" content="Growth Operator Notes" />
   <meta property="og:description" content="A product marketing teardown of Lucca's modular HR software pricing, tested against Capterra and Trustpilot reviews." />
   <meta property="og:url" content="https://jpouandji.com/teardowns/lucca-pricing-promises/" />
 <meta property="og:image" content="https://jpouandji.com/teardowns/lucca-pricing-promises/lucca-header.png"/>
@@ -20,7 +21,7 @@
     "@type": "Article",
     "headline": "What Lucca's Pricing Page Promises, and What Its Reviews Remember",
     "description": "A product marketing teardown testing Lucca's modular pricing pitch against verified Capterra and Trustpilot reviews.",
-    "author": {"@type": "Person", "name": "Jean-Philippe Ouandji"},
+    "author": {"@type": "Person", "@id": "https://jpouandji.com/about/#person", "name": "Jean-Philippe Ouandji", "url": "https://jpouandji.com/about/"},
     "datePublished": "2026-06-24",
     "dateModified": "2026-07-07",
     "publisher": {"@type": "Organization", "name": "Growth Operator Notes"},
@@ -33,6 +34,7 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
+    gtag('config', 'G-CWB7VQ56XE');
     window.addEventListener('load', function() {
       var scrollDepths = [25, 50, 75, 100];
       var firedDepths = [];
@@ -71,7 +73,7 @@
 
     .site-nav { border-bottom: 2px solid var(--ink); padding: 0.75rem 1rem; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; background: var(--paper); z-index: 100; }
     .nav-brand { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 900; color: var(--ink); border: none; letter-spacing: -0.01em; }
-    .nav-links { display: flex; gap: 1.5rem; list-style: none; }
+    .nav-links { display: flex; gap: 1.5rem; list-style: none; flex-wrap: wrap; justify-content: flex-end; row-gap: 0.4rem; }
     .nav-links a { font-family: 'IBM Plex Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); border: none; }
     .nav-links a:hover { color: var(--accent); opacity: 1; }
     .nav-links a.active { color: var(--ink); }
@@ -214,9 +216,11 @@
   <nav class="site-nav">
     <a href="https://jpouandji.com/" class="nav-brand">Growth Operator Notes</a>
     <ul class="nav-links">
-      <li><a href="https://jpouandji.com/">Portfolio</a></li>
+      <li><a href="https://jpouandji.com/">Analysis</a></li>
       <li><a href="https://jpouandji.com/teardowns/" class="active">Teardowns</a></li>
-      <li><a href="https://jpouandji.com/africa-ic-checklist/">Tools</a></li>
+      <li><a href="https://jpouandji.com/retrospectives/">Retrospectives</a></li>
+      <li><a href="https://jpouandji.com/tools/">Tools</a></li>
+      <li><a href="https://jpouandji.com/about/">About</a></li>
       <li><a href="https://jpouandji.com/#contact">Contact</a></li>
     </ul>
   </nav>
