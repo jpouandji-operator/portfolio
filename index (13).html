@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lucca Teardown: HR Pricing Promises vs Reviews</title>
+  <meta name="description" content="A product marketing teardown of Lucca&#x27;s modular HR pricing: what pay-for-what-you-use promises, and what Capterra and Trustpilot reviewers report."/>
+  <meta name="keywords" content="Lucca HR software review, modular pricing SaaS, B2B SaaS pricing strategy, product marketing teardown, GTM motion analysis, PayFit vs Lucca, SIRH France" />
+  <link rel="canonical" href="https://jpouandji.com/teardowns/lucca-pricing-promises/" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="What Lucca's Pricing Page Promises, and What Its Reviews Remember" />
+  <meta property="og:site_name" content="Growth Operator Notes" />
+  <meta property="og:description" content="A product marketing teardown of Lucca's modular HR software pricing, tested against Capterra and Trustpilot reviews." />
+  <meta property="og:url" content="https://jpouandji.com/teardowns/lucca-pricing-promises/" />
+<meta property="og:image" content="https://jpouandji.com/teardowns/lucca-pricing-promises/lucca-header.png"/>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "What Lucca's Pricing Page Promises, and What Its Reviews Remember",
+    "description": "A product marketing teardown testing Lucca's modular pricing pitch against verified Capterra and Trustpilot reviews.",
+    "author": {"@type": "Person", "@id": "https://jpouandji.com/about/#person", "name": "Jean-Philippe Ouandji", "url": "https://jpouandji.com/about/"},
+    "datePublished": "2026-06-24",
+    "dateModified": "2026-07-07",
+    "publisher": {"@type": "Organization", "name": "Growth Operator Notes"},
+    "mainEntityOfPage": "https://jpouandji.com/teardowns/lucca-pricing-promises/"
+  }
+  </script>
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CWB7VQ56XE"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-CWB7VQ56XE');
+    window.addEventListener('load', function() {
+      var scrollDepths = [25, 50, 75, 100];
+      var firedDepths = [];
+      window.addEventListener('scroll', function() {
+        var scrollPercent = (window.scrollY + window.innerHeight) / document.documentElement.scrollHeight * 100;
+        scrollDepths.forEach(function(depth) {
+          if (scrollPercent >= depth && !firedDepths.includes(depth)) {
+            gtag('event', 'scroll', {'event_category': 'Engagement', 'event_label': depth + '% scrolled'});
+            firedDepths.push(depth);
+          }
+        });
+      });
+    });
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=IBM+Plex+Mono:wght@400;500&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=IBM+Plex+Mono:wght@400;500&display=swap" /></noscript>
+
+  <style>
+    :root {
+      --paper: #f5f0e8;
+      --ink: #0f0e0c;
+      --accent: #c8320a;
+      --muted: #7a7060;
+      --rule: #d4cfc4;
+      --surface: #edeae2;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { background: var(--paper); }
+    body { font-family: 'Georgia', serif; font-size: 16px; line-height: 1.7; color: var(--ink); background: var(--paper); -webkit-font-smoothing: antialiased; }
+    a { color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent); }
+    a:hover { opacity: 0.7; }
+    img { max-width: 100%; height: auto; display: block; }
+
+    .site-nav { border-bottom: 2px solid var(--ink); padding: 0.75rem 1rem; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; background: var(--paper); z-index: 100; }
+    .nav-brand { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 900; color: var(--ink); border: none; letter-spacing: -0.01em; }
+    .nav-links { display: flex; gap: 1.5rem; list-style: none; flex-wrap: wrap; justify-content: flex-end; row-gap: 0.4rem; }
+    .nav-links a { font-family: 'IBM Plex Mono', monospace; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); border: none; }
+    .nav-links a:hover { color: var(--accent); opacity: 1; }
+    .nav-links a.active { color: var(--ink); }
+
+    .breadcrumb { font-family: 'IBM Plex Mono', monospace; font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); max-width: 700px; margin: 1.25rem auto 0; padding: 0 1rem; }
+    .breadcrumb a { border: none; color: var(--muted); }
+    .breadcrumb a:hover { color: var(--accent); opacity: 1; }
+
+    .article-full { padding: 1rem 1rem 1.5rem; max-width: 700px; margin: 0 auto; }
+    .article-full-header { margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--rule); }
+    .article-meta { font-family: 'IBM Plex Mono', monospace; font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 0.5rem; }
+    .article-full h1 { font-family: 'Playfair Display', serif; font-size: 1.6rem; font-weight: 900; line-height: 1.25; margin-bottom: 0.5rem; }
+    .article-deck { font-size: 1rem; font-style: italic; color: var(--muted); margin-top: 0.5rem; }
+
+    .header-image { width: calc(100% + 2rem); margin-left: -1rem; margin-right: -1rem; margin-bottom: 1.5rem; display: block; }
+    .header-image img { width: 100%; height: auto; display: block; }
+
+    .stat-strip {
+      display: flex;
+      gap: 0;
+      margin: 1.5rem -1rem;
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      background: var(--surface);
+      overflow: hidden;
+    }
+    .stat-item {
+      flex: 1;
+      padding: 1rem;
+      text-align: center;
+      border-right: 1px solid var(--rule);
+    }
+    .stat-item:last-child { border-right: none; }
+    .stat-number { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 900; color: var(--ink); display: block; }
+    .stat-label { font-family: 'IBM Plex Mono', monospace; font-size: 0.55rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); display: block; margin-top: 0.2rem; }
+
+    .article-full h2 { font-family: 'Playfair Display', serif; font-size: 1.2rem; font-weight: 700; margin: 1.75rem 0 0.75rem 0; }
+    .article-full p { margin-bottom: 1rem; font-size: 0.96rem; line-height: 1.75; }
+    .article-full strong { font-weight: 700; color: var(--ink); }
+
+    .review-pull {
+      margin: 1.75rem -1rem;
+      padding: 1.25rem 1.5rem;
+      border-left: 4px solid var(--accent);
+      background: var(--ink);
+      color: var(--paper);
+      opacity: 0;
+      transform: translateX(-12px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .review-pull.in-view { opacity: 1; transform: translateX(0); }
+    .review-pull-source {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.6rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin-bottom: 0.6rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .review-pull-source::before { content: "\201C"; font-family: 'Playfair Display', serif; font-size: 1rem; }
+    .review-pull blockquote {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 1.1rem;
+      line-height: 1.5;
+      color: var(--paper);
+    }
+
+    .competitor-grid {
+      margin: 1.5rem -1rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      border: 1px solid var(--rule);
+    }
+    .competitor-cell {
+      padding: 0.9rem 1rem;
+      border-right: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+    }
+    .competitor-cell:nth-child(even) { border-right: none; }
+    .competitor-cell:nth-last-child(-n+2) { border-bottom: none; }
+    .competitor-name { font-family: 'IBM Plex Mono', monospace; font-size: 0.7rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); display: block; margin-bottom: 0.3rem; }
+    .competitor-angle { font-size: 0.82rem; line-height: 1.5; color: var(--ink); }
+
+    .insight-box { background: var(--ink); color: var(--paper); padding: 1rem; margin: 1.5rem -1rem; border-left: 3px solid var(--accent); }
+    .insight-box::before { content: "OPERATOR READ"; font-family: 'IBM Plex Mono', monospace; font-size: 0.6rem; letter-spacing: 0.1em; color: var(--accent); display: block; margin-bottom: 0.5rem; }
+    .insight-box p { font-size: 0.9rem; line-height: 1.6; margin-bottom: 0; color: var(--paper); }
+    .insight-box strong { color: var(--paper); font-weight: 700; }
+
+    .funnel-gap {
+      margin: 1.5rem -1rem;
+      background: var(--surface);
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      padding: 1.25rem 1.5rem;
+    }
+    .funnel-gap-label { font-family: 'IBM Plex Mono', monospace; font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 0.75rem; }
+    .funnel-steps { display: flex; align-items: center; gap: 0; flex-wrap: wrap; }
+    .funnel-step { text-align: center; flex: 1; min-width: 80px; }
+    .funnel-step-label { font-family: 'IBM Plex Mono', monospace; font-size: 0.6rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); display: block; margin-bottom: 0.3rem; }
+    .funnel-step-dot { width: 32px; height: 32px; border-radius: 50%; margin: 0 auto; display: flex; align-items: center; justify-content: center; font-family: 'IBM Plex Mono', monospace; font-size: 0.65rem; font-weight: 500; }
+    .funnel-step-dot.filled { background: var(--ink); color: var(--paper); }
+    .funnel-step-dot.broken { background: var(--surface); border: 2px dashed var(--accent); color: var(--accent); }
+    .funnel-arrow { font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem; color: var(--rule); flex-shrink: 0; padding: 0 0.25rem; align-self: center; margin-top: 1rem; }
+
+    .sources { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-size: 0.85rem; }
+
+    .contact { padding: 2rem 1rem; text-align: center; border-top: 2px solid var(--ink); }
+    .contact-inner { max-width: 600px; margin: 0 auto; }
+    .contact h2 { font-family: 'Playfair Display', serif; font-size: 1.3rem; margin-bottom: 0.5rem; }
+    .contact-sub { font-size: 0.9rem; color: var(--muted); margin-bottom: 1.5rem; line-height: 1.6; }
+    .contact-buttons { display: flex; flex-direction: column; gap: 0.75rem; }
+    .btn { display: block; padding: 0.75rem 1.5rem; background: var(--ink); color: var(--paper); border: 2px solid var(--ink); font-family: 'IBM Plex Mono', monospace; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    .btn:hover { background: var(--paper); color: var(--ink); opacity: 1; }
+    .btn-primary { background: var(--accent); border-color: var(--accent); }
+    .btn-primary:hover { background: var(--paper); color: var(--accent); }
+
+    footer { padding: 1rem; text-align: center; font-family: 'IBM Plex Mono', monospace; font-size: 0.65rem; color: var(--muted); border-top: 1px solid var(--rule); }
+
+    @media (min-width: 768px) {
+      .article-full { padding: 2.5rem 2rem; }
+      .article-full h1 { font-size: 2rem; }
+      .header-image { width: 100%; margin-left: 0; margin-right: 0; }
+      .stat-strip { margin-left: 0; margin-right: 0; }
+      .review-pull { margin-left: 0; margin-right: 0; }
+      .insight-box { margin-left: 0; margin-right: 0; }
+      .competitor-grid { margin-left: 0; margin-right: 0; }
+      .funnel-gap { margin-left: 0; margin-right: 0; }
+      .contact { padding: 3rem 2rem; }
+      .contact-buttons { flex-direction: row; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="site-nav">
+    <a href="https://jpouandji.com/" class="nav-brand">Growth Operator Notes</a>
+    <ul class="nav-links">
+      <li><a href="https://jpouandji.com/">Analysis</a></li>
+      <li><a href="https://jpouandji.com/teardowns/" class="active">Teardowns</a></li>
+      <li><a href="https://jpouandji.com/retrospectives/">Retrospectives</a></li>
+      <li><a href="https://jpouandji.com/tools/">Tools</a></li>
+      <li><a href="https://jpouandji.com/about/">About</a></li>
+      <li><a href="https://jpouandji.com/#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <p class="breadcrumb"><a href="https://jpouandji.com/teardowns/">Teardowns</a> / Lucca</p>
+
+  <article class="article-full">
+    <div class="article-full-header">
+      <div class="article-meta">Teardown 01 - B2B SaaS - HR Tech - 24 June 2026</div>
+      <h1>What Lucca's Pricing Page Promises, and What Its Reviews Remember</h1>
+      <p class="article-deck">Lucca's modular pricing is a genuine point of difference in a category trained to expect bloated suites. The reviews show what happens once a buyer starts actually choosing modules.</p>
+    </div>
+
+    <div class="header-image">
+      <!-- Replace src with the DALL-E image once generated -->
+      <img src="lucca-header.png" alt="Lucca modular HR software pricing teardown" />
+    </div>
+
+    <div class="stat-strip">
+      <div class="stat-item">
+        <span class="stat-number">20+</span>
+        <span class="stat-label">Years in market</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">7,800</span>
+        <span class="stat-label">Clients, 130+ countries</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">50-5k</span>
+        <span class="stat-label">Employee sweet spot</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number">4.3/5</span>
+        <span class="stat-label">Market rating, 2026</span>
+      </div>
+    </div>
+
+    <p>I found Lucca through their homepage, where the pitch is simple: pick the modules you need, skip the rest, stop paying for software you'll never open. Smart positioning. French HR software has spent years training buyers to expect bloated all-in-one suites, so "pay only for what you use" is a real point of difference in a market where Lucca has been operating for over twenty years and serves more than 7,800 clients across 130 countries. I wanted to know if that pitch held up once you got past the homepage and into what people who'd actually bought the thing said about it. It is the same question I keep coming back to in <a href="https://jpouandji.com/ai-africa-platform-economics/" target="_blank" rel="noopener">how platform economics plays out once a product scales past its pitch</a>: the moat that looks clean in a deck is rarely the moat that survives contact with real usage.</p>
+
+    <p>Mostly it does. But there's one thing reviewers keep saying that the marketing never mentions, and it's worth slowing down on.</p>
+
+    <h2>The Pricing Pitch, Tested Against the Reviews</h2>
+
+    <p>A <a href="https://www.capterra.fr/" target="_blank" rel="noopener">Capterra reviewer</a> wrote that costs can climb fast once you start adding modules you don't really need. Another named the package system itself, the exact thing being sold as the advantage, as the worst part of using the product. Same idea, two different moments: pitched as a strength before the sale, lived as a complaint after it.</p>
+
+    <div class="review-pull">
+      <p class="review-pull-source">Review - Capterra</p>
+      <blockquote>Costs can climb fast once you start adding modules you don't really need.</blockquote>
+    </div>
+
+    <h2>Two Products Talking to Two Different People</h2>
+
+    <p>Lucca is also, functionally, two products talking to two different people. The website greets a buyer with cost language: reduce the tasks that cost you money, build the HR environment that fits your needs. That's a pitch aimed at whoever has to justify this purchase to a finance director. The app store listing drops all of that. It talks about supporting your daily working life, your HR tasks at your fingertips. No cost framing, no builder language, just reassurance for an employee who didn't choose this software and might not love using it.</p>
+
+    <p>You can see that second audience again in the five screenshots Lucca chose for its app store page: check your leave balance, book time off, log your hours, expense a receipt, look up a payslip. None of these happen daily. None are complicated once you're in the app. What they share is that they're the handful of moments an employee actually worries about: am I getting paid right, is my leave actually booked, did that expense go through. That's a deliberate choice about what to put in front of a skeptical user, and it's a smart one.</p>
+
+    <h2>Squeezed from Both Ends: the Competitive Reality</h2>
+
+    <p>The modularity pitch that built Lucca over twenty years is now being flanked from two directions at once. Lucca sits in a defined sweet spot, companies of 50 to 5,000 employees that need structured HR processes but aren't large enough to justify an enterprise-grade SIRH. The problem is that this sweet spot is increasingly competitive on both sides.</p>
+
+    <p>On the smaller end, <a href="https://www.payfit.com/fr/" target="_blank" rel="noopener">PayFit</a> and Factorial offer tighter, more predictable all-in-one pricing that removes the module selection anxiety entirely. On the larger end, Personio and Cegid Talentsoft serve companies that have outgrown Lucca's depth on talent management and complex payroll rules. The four direct named competitors in the French PME/ETI SIRH market, Factorial, Personio, Eurécia, and BambooHR, each win on at least one criterion that Lucca either doesn't lead on or actively struggles with.</p>
+
+    <div class="competitor-grid">
+      <div class="competitor-cell">
+        <span class="competitor-name">PayFit</span>
+        <span class="competitor-angle">Wins on native payroll integration. Predictable per-user pricing removes the module-selection anxiety that drives Lucca's most common complaint.</span>
+      </div>
+      <div class="competitor-cell">
+        <span class="competitor-name">Factorial</span>
+        <span class="competitor-angle">Wins on breadth and entry-level pricing. Recruitement, onboarding, and performance management in one subscription, without the modular cost build-up.</span>
+      </div>
+      <div class="competitor-cell">
+        <span class="competitor-name">Personio</span>
+        <span class="competitor-angle">Wins on European mid-market completeness. Broader functional coverage at a competitive all-in rate for companies between 50 and 2,000 employees.</span>
+      </div>
+      <div class="competitor-cell">
+        <span class="competitor-name">Cegid Talentsoft</span>
+        <span class="competitor-angle">Wins above 300 employees on talent and GPEC depth. Lucca's own sweet spot ceiling, once headcount rises and HR complexity demands more.</span>
+      </div>
+    </div>
+
+    <p>None of this means Lucca is losing. Their reputation for UI quality and module coherence remains genuinely strong, and one independent 2026 review rated Poplee Entretiens and Figgo as the best products in their category in France without a real competitor at the same level. But "the incumbent with a solid reputation" and "the incumbent under competitive pressure from both ends" can both be true at the same time.</p>
+
+    <h2>Where the Modularity Pitch Meets Its Own Reviews</h2>
+
+    <p>Here's where the pricing complaint becomes more than a grumble. Lucca's own argument for its modularity is that the pieces talk to each other, absences checked automatically against expense notes, nothing siloed the way a stitched-together toolkit would be. Real claim, well made. But a <a href="https://www.trustpilot.com/" target="_blank" rel="noopener">Trustpilot reviewer</a> describes the opposite experience: an account executive promised full payroll integration during the sales process, and the customer spent months manually exporting CSV files because the integration didn't work the way it had been pitched.</p>
+
+    <div class="review-pull">
+      <p class="review-pull-source">Review - Trustpilot</p>
+      <blockquote>Promised full payroll integration during the sales process. Months of manual CSV exports followed.</blockquote>
+    </div>
+
+    <p>Same pattern on the expense side. Cleemy's receipt scanner is supposed to remove manual work. One manager described it flagging expenses as errors whenever they fell on a non-working day, even for teams that travel on weekends as part of the job. A feature sold as effortless was generating its own monthly cleanup task.</p>
+
+    <div class="review-pull">
+      <p class="review-pull-source">Review - Verified User</p>
+      <blockquote>The OCR flags weekend expenses as errors, even for teams that travel as part of the job.</blockquote>
+    </div>
+
+    <h2>The Acquisition Gap, Tested Directly</h2>
+
+    <p>The same tension shows up one stage earlier in the funnel, before anyone has even signed. Lucca's own published process requires a consultant to accompany each prospect through module selection after a demo request. I submitted that demo request and received no follow-up. No confirmation email arrived, no consultant reached out, no redirect to alternative resources.</p>
+
+    <div class="funnel-gap">
+      <p class="funnel-gap-label">Observed acquisition flow</p>
+      <div class="funnel-steps">
+        <div class="funnel-step">
+          <span class="funnel-step-label">Homepage</span>
+          <span class="funnel-step-dot filled">01</span>
+        </div>
+        <span class="funnel-arrow">-&gt;</span>
+        <div class="funnel-step">
+          <span class="funnel-step-label">Demo CTA</span>
+          <span class="funnel-step-dot filled">02</span>
+        </div>
+        <span class="funnel-arrow">-&gt;</span>
+        <div class="funnel-step">
+          <span class="funnel-step-label">Demo request form</span>
+          <span class="funnel-step-dot filled">03</span>
+        </div>
+        <span class="funnel-arrow">-&gt;</span>
+        <div class="funnel-step">
+          <span class="funnel-step-label">Consultant follow-up</span>
+          <span class="funnel-step-dot broken">?</span>
+        </div>
+      </div>
+    </div>
+
+    <p>Lucca is clear in its positioning that the product is designed for companies with 50 or more employees, and deployment of a single module typically takes 2 to 4 weeks with Lucca's accompanying support. A prospect who does not fit that profile would logically receive lower priority in the follow-up queue. That is a rational sales triage decision. The gap is not the triage itself, it is that the triage is invisible. There is no upfront indication of the company size this process is designed for, no automated confirmation that sets expectations, and no alternative path for a prospect who falls outside the target segment. The result is a prospect who invested time, submitted their details, and received silence. For anyone evaluating HR tools in a competitive shortlist, the natural response is to move to the next tab.</p>
+
+    <div class="insight-box">
+      <p><strong>Operator read:</strong> None of this breaks the product. Lucca's reputation for being easy to use holds up everywhere I looked, and it's earned. What the pricing complaints, the integration gap, the OCR errors, and the acquisition silence all share is a sales motion that runs slightly ahead of what gets delivered at the point of contact. The fix is not abandoning modular pricing, which is a genuine and defensible position in this market. It is making the implicit visible: show a prospective buyer what a company their size typically ends up paying across a given module combination, and add a confirmation step to the demo request flow that sets expectations on timeline and next steps before a consultant follows up. These two changes would address the most common post-sale regret and the most avoidable pre-sale friction at the same time. This is the same due-diligence logic behind the <a href="https://jpouandji.com/africa-ic-checklist/" target="_blank" rel="noopener">distribution economics test in the Africa IC Checklist</a>: the gap between what a sales motion promises and what a product delivers at contact is exactly where risk hides, whether the market is French HR software or African fintech infrastructure.</p>
+    </div>
+
+    <h2>What I Did Not Verify</h2>
+
+    <p>The exact onboarding step count for a qualified prospect completing a full demo and multi-module activation flow remains unverified from publicly available material. The acquisition experience described above reflects one demo request submission and cannot be taken as representative of the full consultant-led journey for a company in Lucca's target segment of 50 to 5,000 employees.</p>
+
+    <div class="sources">
+      <strong>Sources:</strong><br>
+      - <a href="https://www.capterra.fr/" target="_blank" rel="noopener">Capterra - Lucca reviews</a><br>
+      - <a href="https://www.trustpilot.com/" target="_blank" rel="noopener">Trustpilot - Lucca reviews</a><br>
+      - <a href="https://www.lucca.fr/" target="_blank" rel="noopener">Lucca - pricing and product pages</a><br>
+      - <a href="https://meilleur-logiciel-rh.fr/avis/lucca.html" target="_blank" rel="noopener">Meilleur Logiciel RH - Lucca 2026 independent review</a><br>
+      - <a href="https://www.lafabriquedunet.fr/logiciels/alternatives/alternative-lucca" target="_blank" rel="noopener">La Fabrique du Net - Alternatives to Lucca</a><br>
+      - <a href="https://www.impli.fr/avis/lucca" target="_blank" rel="noopener">Impli - Avis Lucca 2026, process d'inscription et deploiement</a><br>
+      - <a href="https://www.apogea.fr/lucca-avis/" target="_blank" rel="noopener">Apogea - Avis Lucca integrateur certifie, March 2026</a>
+    </div>
+  </article>
+
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <h2>Building or hiring for product marketing?</h2>
+      <p class="contact-sub">This is one teardown in an ongoing series testing pricing pages against real customer reviews. If you want the same pass run on your product, or you're hiring for product marketing, let's talk.</p>
+      <div class="contact-buttons">
+        <a href="mailto:jpouandji@gmail.com" class="btn btn-primary" onclick="gtag('event', 'teardown_email_click'); return true;">&#x2709; Email Jean-Philippe</a>
+        <a href="https://linkedin.com/in/jean-philippe-ouandji" class="btn" target="_blank" rel="noopener" onclick="gtag('event', 'teardown_linkedin_click');">LinkedIn Profile</a>
+        <a href="https://www.linkedin.com/company/growth-operator-notes/" class="btn" target="_blank" rel="noopener" onclick="gtag('event', 'teardown_gon_click');">Growth Operator Notes</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Jean-Philippe Ouandji - Growth Operator Notes - Paris, France - 2026</p>
+  </footer>
+
+  <script>
+    (function() {
+      var pulls = document.querySelectorAll('.review-pull');
+      if (!('IntersectionObserver' in window)) {
+        pulls.forEach(function(p) { p.classList.add('in-view'); });
+        return;
+      }
+      var observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('in-view');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.3 });
+      pulls.forEach(function(p) { observer.observe(p); });
+    })();
+  </script>
+
+</body>
+</html>
