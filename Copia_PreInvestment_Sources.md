@@ -193,12 +193,12 @@ What follows is the IC Checklist run as it would have appeared at Series C (Janu
 
 - **July 2021 (pre-Series C):** Copia expanded to Uganda
 - **January 2022:** Series C closes at $50M. Total raised approximately $83.5M.
-- **December 2022:** Copia suspended Uganda operations, citing "economic downturn and constrained capital markets." Chose to focus on Kenyan markets. (Source: Techpoint Africa, July 2024)
+- **April 2023:** Copia suspended Uganda operations, citing "economic downturn and constrained capital markets." Chose to focus on Kenyan markets and paused Rwanda and Tanzania. (Source: TechCabal, 19 April 2023. Corrected 9 December 2026: this note previously said December 2022.)
 - **December 2023:** Copia raised a $20M Series C extension round led by Enza Capital, with Goodwell, DFC, and Sorenson Foundation. (Source: WeeTracker, May 2024)
-- **July 2023:** Copia cut approximately 700 staff - 25% of Kenyan headcount. (Source: WeeTracker, May 2024)
+- **Mid 2023:** Copia cut about 350 staff in Kenya, its third round of layoffs that year, after the Uganda exit in April. (Source: TechCabal, 2023. Corrected 9 December 2026: this note previously said about 700.)
 - **May 16, 2024:** CEO Tim Steel communicated to staff the possibility of "far-reaching organizational restructuring or complete shutdown." Company legally obligated to provide one month's notice of redundancy. (Source: WeeTracker, TechWeez, May 2024)
 - **May 17, 2024:** Copia's board approved Chapter 7 bankruptcy filing. Balance sheet at filing: $45.5M in liabilities, $404,000 in assets, $20,300 in cash. $17M owed to WTI Fund Inc. as senior secured creditor. (Source: Launch Base Africa, November 2024)
-- **May 2024:** All 1,500 remaining employees laid off. KPMG (Makenzi Muthusi and Julius Ngonga) appointed as administrators.
+- **May-June 2024:** More than 1,000 employees laid off (reports range from 1,060, TechCabal, to 1,500, Techpoint). KPMG (Makenzi Muthusi and Julius Ngonga) appointed as administrators.
 - **July 2024:** Kenyan unit liquidation confirmed. KPMG failed to secure new investment. (Source: Techpoint Africa, Launch Base Africa)
 - **Total raised at collapse:** Approximately $116-123M (sources vary slightly). Cash at collapse: $20,300.
 
@@ -208,7 +208,7 @@ What follows is the IC Checklist run as it would have appeared at Series C (Janu
 
 2. **Unit economics never proven:** The $20,300 cash against $45.5M liabilities at bankruptcy filing indicates that despite 13M+ orders and $120M+ raised, the model never reached cash generation.
 
-3. **Uganda withdrawal as early signal:** The Uganda suspension in December 2022 - just 11 months after the Series C closed - was publicly framed as capital market constraints. But the speed of the withdrawal suggests the Uganda unit economics were worse than the Kenya model, and Kenya itself was not profitable.
+3. **Uganda withdrawal as early signal:** The Uganda suspension in April 2023 - 15 months after the Series C closed - was publicly framed as capital market constraints. But the speed of the withdrawal suggests the Uganda unit economics were worse than the Kenya model, and Kenya itself was not profitable.
 
 4. **Agent network scale did not produce unit economics improvement:** Growth from 5,000 agents (Series B) to 50,000 agents (Series C) did not produce the expected distribution cost efficiency. The agent commission structure and last-mile delivery costs appear to have remained structurally challenging at scale.
 
@@ -218,7 +218,7 @@ What follows is the IC Checklist run as it would have appeared at Series C (Janu
 
 **Where the tool would have flagged correctly:**
 
-The RED flag on distribution economics was the right call. The tool would have asked: "Walk me through the full margin stack from your product to the end customer." That question - if answered honestly by the Copia team in January 2022 - would have surfaced that 11 months later they would be withdrawing from Uganda and that the agent commission + last-mile delivery cost structure was not producing profitable unit economics at scale.
+The RED flag on distribution economics was the right call. The tool would have asked: "Walk me through the full margin stack from your product to the end customer." That question - if answered honestly by the Copia team in January 2022 - would have surfaced that 15 months later they would be withdrawing from Uganda and that the agent commission + last-mile delivery cost structure was not producing profitable unit economics at scale.
 
 The RED flag on exit pathway was also correct. With $120M+ raised and a governance structure that included multiple DFI investors, the cap table and exit pathway complexity should have been assessed before another $50M went in.
 
@@ -231,7 +231,7 @@ The tool also does not assess the distinction between demand validation by volum
 **Benchmark repository additions from this research:**
 
 - The $20,300 cash against $45.5M liabilities figure is a useful data point for the "model origin / capital efficiency" discussion in war games retrospectives
-- The Uganda withdrawal within 11 months of Series C is a documented expansion failure mode - geographic expansion before unit economics proven in primary market
+- The Uganda withdrawal within 15 months of Series C is a documented expansion failure mode - geographic expansion before unit economics proven in primary market
 - The agent network scale (5,000 to 50,000) without corresponding unit economics improvement documents that agent network size is not itself a moat
 
 **IC Checklist improvements flagged:**
