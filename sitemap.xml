@@ -50,7 +50,7 @@
   <!-- Teardown 01 - Lucca -->
   <url>
     <loc>https://jpouandji.com/teardowns/lucca-pricing-promises/</loc>
-    <lastmod>2026-07-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -96,9 +96,16 @@
   </url>
 
   <!-- GON Articles -->
+  <!-- Market entry in Cameroon and CEMAC bank credit -->
+  <url>
+    <loc>https://jpouandji.com/market-entry-cameroon-cemac-bank-credit/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <url>
     <loc>https://jpouandji.com/bceao-pi-spi-wave-regulatory-navigation-africa/</loc>
-    <lastmod>2026-07-13</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -170,7 +177,7 @@
   <!-- War games retrospectives -->
   <url>
     <loc>https://jpouandji.com/copia-global-war-games-retrospective/</loc>
-    <lastmod>2026-05-01</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
