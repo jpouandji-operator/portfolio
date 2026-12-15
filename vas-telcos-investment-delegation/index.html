@@ -19,7 +19,7 @@
   </script>
   <script src="https://www.googletagmanager.com/gtag/js?id=G-CWB7VQ56XE"></script>
   <script>
-    window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CWB7VQ56XE');
+    window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());var gonInternal=(function(){try{var q=location.search;if(/[?&]gon_internal=1(&|$)/.test(q))localStorage.setItem('gon_internal','1');if(/[?&]gon_internal=0(&|$)/.test(q))localStorage.removeItem('gon_internal');return localStorage.getItem('gon_internal')==='1';}catch(e){return false;}})();if(gonInternal){gtag('set',{traffic_type:'internal'});}gtag('config','G-CWB7VQ56XE',gonInternal?{traffic_type:'internal'}:{});
     window.addEventListener('load',function(){var d=[25,50,75,100],f=[];window.addEventListener('scroll',function(){var p=(window.scrollY+window.innerHeight)/document.documentElement.scrollHeight*100;d.forEach(function(x){if(p>=x&&!f.includes(x)){gtag('event','scroll',{'event_category':'Engagement','event_label':x+'% scrolled'});f.push(x);}});});});
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"/>

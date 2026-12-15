@@ -32,7 +32,7 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', 'G-CWB7VQ56XE');
+    var gonInternal=(function(){try{var q=location.search;if(/[?&]gon_internal=1(&|$)/.test(q))localStorage.setItem('gon_internal','1');if(/[?&]gon_internal=0(&|$)/.test(q))localStorage.removeItem('gon_internal');return localStorage.getItem('gon_internal')==='1';}catch(e){return false;}})();if(gonInternal){gtag('set',{traffic_type:'internal'});}gtag('config','G-CWB7VQ56XE',gonInternal?{traffic_type:'internal'}:{});
     window.addEventListener('load', function() {
       var scrollDepths = [25, 50, 75, 100];
       var firedDepths = [];
