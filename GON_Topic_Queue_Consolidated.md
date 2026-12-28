@@ -42,7 +42,7 @@ Score each item 1–3 on six criteria. Max: 18. Minimum to develop: 12.
 | A03 | "The 41% Number That Changes Everything About African VC" | 16/18 | Queued | |
 | A04 | "Kenya Didn't Beat Nigeria. The Naira Did." | 15/18 | Queued | |
 | A05 | "Rwanda Is the Regulatory Hub Nobody Noticed" | 15/18 | Queued | |
-| A06 | "Ivory Coast Has 23 Deals. Senegal Has Wave." | 15/18 | Queued | |
+| A06 | "Ivory Coast Has 23 Deals. Senegal Has Wave." | 15/18 → 13/18 (rescored 2026-12-28) | [DRAFTED — pending JP review — 2026-12-28] | Draft at `ivory-coast-senegal-wave-funding-tables/index.html`. The "23 deals" figure traces to a Digest Africa count from about 2021, so it was dropped. New angle: Wave's 2025 debt is booked under Senegal while a large part of its business is in Ivory Coast. |
 | A07 | Pressure Test #1: The Database Architecture | 15/18 | Queued | Different format — operator stress-test piece |
 | A08 | Moniepoint Kenya acquisition (Sumac Microfinance Bank as entry template) | 15/18 | Queued | Memory-only — no source file found; routine must verify primary sources before developing |
 
@@ -110,5 +110,6 @@ Score each item 1–3 on six criteria. Max: 18. Minimum to develop: 12.
 | Date | Change |
 |---|---|
 | 30 Jun 2026 | File created. Consolidated from GON_Scan_and_Article_Pipeline_v2.md, GON_Master_Session_State_May18.md, GON_Master_Session_State_May25.md. Previous files retired from active use. |
+| 28 Dec 2026 | Routine: A06 drafted. A01 treated as live; A02 to A05 treated as drafted in open PRs, not on main. |
 
 Airtable token rotated — date unknown, confirmed by JP 1 Jul 2026. New token stored in Routine environment.
