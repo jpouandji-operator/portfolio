@@ -1,8 +1,16 @@
 # Weekly check of every outbound link on the site.
 # If a link is dead, it opens an issue in this repository listing the pages and links.
 # Runs every Monday at 05:17 UTC, and on demand from the Actions tab (Run workflow).
-# Sites that block bots (403) or rate-limit (429) are counted as alive, and LinkedIn
-# is skipped because it answers every bot with an error.
+# Sites that block bots (403) or rate-limit (429) are counted as alive.
+# Skipped on purpose:
+#   linkedin.com         answers every bot with an error
+#   launchbaseafrica.com unreachable from GitHub's runners; checked by hand, alive (29 Dec 2026)
+#   businesswire.com     refuses automated checks (HTTP/2 error); press releases stay online
+#   mtn.cm, beac.int     regulator and operator PDFs cited by the CEMAC article, which time out
+#                        from GitHub's runners; checked when the article was published (Dec 2026)
+#   mpharma.com          company site, times out from GitHub's runners; the company is active
+# Root-relative links (/gon-kit.css, favicons) resolve against the repository (--root-dir);
+# only http and https links are checked.
 name: Link check
 
 on:
@@ -27,10 +35,16 @@ jobs:
           fail: false
           args: >-
             --no-progress
+            --root-dir "${{ github.workspace }}"
             --scheme https --scheme http
-            --max-retries 3 --timeout 30
+            --max-retries 3 --timeout 60
             --accept '200..=299,403,429'
             --exclude 'linkedin\.com'
+            --exclude 'launchbaseafrica\.com'
+            --exclude 'businesswire\.com'
+            --exclude 'mtn\.cm'
+            --exclude 'beac\.int'
+            --exclude 'mpharma\.com'
             --exclude-path .gon
             './**/*.html'
 
