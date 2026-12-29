@@ -6,6 +6,9 @@
 #   linkedin.com         answers every bot with an error
 #   launchbaseafrica.com unreachable from GitHub's runners; checked by hand, alive (29 Dec 2026)
 #   businesswire.com     refuses automated checks (HTTP/2 error); press releases stay online
+#   mtn.cm, beac.int     regulator and operator PDFs cited by the CEMAC article, which time out
+#                        from GitHub's runners; checked when the article was published (Dec 2026)
+#   mpharma.com          company site, times out from GitHub's runners; the company is active
 # Root-relative links (/gon-kit.css, favicons) resolve against the repository (--root-dir);
 # only http and https links are checked.
 name: Link check
@@ -39,6 +42,9 @@ jobs:
             --exclude 'linkedin\.com'
             --exclude 'launchbaseafrica\.com'
             --exclude 'businesswire\.com'
+            --exclude 'mtn\.cm'
+            --exclude 'beac\.int'
+            --exclude 'mpharma\.com'
             --exclude-path .gon
             './**/*.html'
 
