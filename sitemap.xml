@@ -210,6 +210,13 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <!-- War Games Retrospective 05 - Twiga Foods -->
+  <url>
+    <loc>https://jpouandji.com/twiga-foods-war-games-retrospective/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 
   <!-- africa-market-entry intentionally omitted: drafted, never published, removed per JP -->
 

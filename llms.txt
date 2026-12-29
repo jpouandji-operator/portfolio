@@ -28,6 +28,7 @@ Contact: jpouandji@gmail.com. LinkedIn: https://www.linkedin.com/in/jean-philipp
 - [A Lending Company Raised $15.4M and Spent It Like a Software Startup](https://jpouandji.com/gon-wargames-lipalater/): Lipa Later, a buy now, pay later lender; two reds, three ambers, one green.
 - [Sendy Raised $20M as a Marketplace. It Died as a Warehouse Company.](https://jpouandji.com/gon-wargames-sendy/): Sendy's Series B; 22 months from funding to a different business.
 - [Wave Raised $200M While Fighting Orange Over Airtime. The Checklist Would Have Said Yes Anyway.](https://jpouandji.com/gon-wargames-wave/): zero reds, three ambers; the series' first success case.
+- [Why Twiga Foods failed: the warning signs were already public at its 2021 Series C](https://jpouandji.com/twiga-foods-war-games-retrospective/): Twiga Foods' November 2021 Series C, a Kenyan B2B food distributor in administration since August 2026; two reds (distribution economics, capital structure), three ambers, one green.
 
 ## Teardowns (B2B software go-to-market)
 
