@@ -1,0 +1,45 @@
+name: GON checks
+
+# Runs the GON pre-publish checks (claude/tools/gon_checks.py in the GON project)
+# on every page a pull request adds or changes. FAIL items (non-ASCII characters,
+# em or en dashes, voice guide phrases) turn the check red; REVIEW items
+# (on paper or on the ground, short-sentence runs) are listed for JP to judge.
+# Results appear in the pull request's Checks tab, under the job summary.
+
+on:
+  pull_request:
+    paths:
+      - "**.html"
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Run GON checks on changed pages
+        run: |
+          git diff --name-only --diff-filter=AM "${{ github.event.pull_request.base.sha }}" "${{ github.event.pull_request.head.sha }}" -- '*.html' > changed.txt
+          if [ ! -s changed.txt ]; then
+            echo "No HTML page changed." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          set +e
+          python3 .github/scripts/gon_checks.py $(cat changed.txt) > report.txt
+          status=$?
+          set -e
+          cat report.txt
+          {
+            echo "## GON checks"
+            echo
+            echo "FAIL must be fixed before merging. REVIEW is for JP to judge."
+            echo
+            echo '```'
+            cat report.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          exit $status
