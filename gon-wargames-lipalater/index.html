@@ -155,6 +155,7 @@
   .btn-primary{background:var(--accent);border-color:var(--accent);}
   @media (max-width:760px){ .saidwas,.score-row{grid-template-columns:1fr;} .verdict{flex-direction:column;align-items:flex-start;} }
 </style>
+<link rel="stylesheet" href="/gon-kit.css"/>
 </head>
 <body>
 
@@ -187,6 +188,23 @@
     <p>Lipa Later made its money lending to shoppers, so it needed a steady supply of cash to lend and time to earn it back. It raised the wrong kind of money for that, and every new country it entered made the gap wider.
     <span class="asof">Verdict frozen on January 2022 inputs</span></p>
   </div>
+
+
+  <section class="vk-scorecard" aria-labelledby="score-title">
+    <div class="vk-scorecard-head">
+      <h2 id="score-title">The Africa IC Checklist on Lipa Later's 2022 raise</h2>
+      <p class="vk-tally"><b>2</b> red &middot; <b>3</b> amber &middot; <b>1</b> green</p>
+    </div>
+    <ul class="vk-score-grid">
+      <li><a href="#flag-1"><span class="vk-dim">How it was funded</span><span class="vk-q">Is it funded the right way?</span><span class="vk-rag red">Red</span><span class="vk-why">Equity and debt with no split given, for a lender that needs cheap, steady funding.</span></a></li>
+      <li><a href="#flag-2"><span class="vk-dim">Whether people would use it twice</span><span class="vk-q">Do people actually want it?</span><span class="vk-rag red">Red</span><span class="vk-why">About 14% of adults with a credit record, and M-PESA's own overdraft one tap away.</span></a></li>
+      <li><a href="#flag-3"><span class="vk-dim">Whether the partnerships held</span><span class="vk-q">Can it reach customers profitably?</span><span class="vk-rag amber">Amber</span><span class="vk-why">Retail deals that were commercial, not binding.</span></a></li>
+      <li><a href="#flag-4"><span class="vk-dim">The coming regulation</span><span class="vk-q">What could regulators do to it?</span><span class="vk-rag amber">Amber</span><span class="vk-why">Kenya's digital lender rules were already being written.</span></a></li>
+      <li><a href="#flag-5"><span class="vk-dim">The team and the terms</span><span class="vk-q">Can the team execute?</span><span class="vk-rag amber">Amber</span><span class="vk-why">The founders knew the market; the debt terms were never disclosed.</span></a></li>
+      <li><a href="#flag-6"><span class="vk-dim">Whether the market was real</span><span class="vk-q">Was there demand at all?</span><span class="vk-rag green">Green</span><span class="vk-why">Shoppers did want to buy now and pay later.</span></a></li>
+    </ul>
+    <p class="vk-note">Run on what was public in 2022. Select a dimension to read the evidence.</p>
+  </section>
 
   <div class="rules">
     <span class="rule-chip"><b>No hindsight.</b> Only what was public in January 2022.</span>
@@ -238,7 +256,7 @@
     <div class="assess-intro">The checklist scores a deal on six dimensions. Green is fine, amber is a question, red is a stop. One red is enough to fail a deal. This one had two.</div>
     <div class="flags" id="flags">
 
-      <div class="flag open">
+      <div class="flag open" id="flag-1">
         <div class="flag-head"><span class="flag-dot dot-red"></span><span class="flag-q">How it was funded</span><span class="flag-tag red">Red</span><span class="flag-toggle">+</span></div>
         <div class="flag-body"><div class="flag-inner">
           <p class="known"><b>Known in 2022:</b> <a href="https://techcrunch.com/2022/01/13/kenyan-bnpl-startup-lipa-later-eyes-more-african-markets-after-raising-12-million/" target="_blank" rel="noopener" style="color:var(--accent);">the round was announced as a mix of equity and debt</a>, with no split given. Established "buy now, pay later" firms like Klarna, Affirm and Afterpay had already shown the model needs cheap, reliable funding to keep lending: a banking licence, a renewable credit line, or the ability to package and sell its loans. Lipa Later had none of these.</p>
@@ -246,7 +264,7 @@
         </div></div>
       </div>
 
-      <div class="flag">
+      <div class="flag" id="flag-2">
         <div class="flag-head"><span class="flag-dot dot-red"></span><span class="flag-q">Whether people would use it twice</span><span class="flag-tag red">Red</span><span class="flag-toggle">+</span></div>
         <div class="flag-body"><div class="flag-inner">
           <p class="known"><b>Known in 2022:</b> the idea was borrowed from Western markets without checking whether it fit Kenya. Only about 14% of adults had a credit record, which makes lending decisions hard. And there were no credit cards to replace: people already used Fuliza, the instant overdraft built into M-PESA that many Kenyans reach for by default.</p>
@@ -254,7 +272,7 @@
         </div></div>
       </div>
 
-      <div class="flag">
+      <div class="flag" id="flag-3">
         <div class="flag-head"><span class="flag-dot dot-amber"></span><span class="flag-q">Whether the partnerships held</span><span class="flag-tag amber">Amber</span><span class="flag-toggle">+</span></div>
         <div class="flag-body"><div class="flag-inner">
           <p class="known"><b>Known in 2022:</b> the company's edge was meant to be exclusive deals with big retailers. In African retail those deals are commercial, not binding. A store switches to whoever offers it a better cut.</p>
@@ -262,7 +280,7 @@
         </div></div>
       </div>
 
-      <div class="flag">
+      <div class="flag" id="flag-4">
         <div class="flag-head"><span class="flag-dot dot-amber"></span><span class="flag-q">The coming regulation</span><span class="flag-tag amber">Amber</span><span class="flag-toggle">+</span></div>
         <div class="flag-body"><div class="flag-inner">
           <p class="known"><b>Known in 2022:</b> Kenya was already writing new licensing rules for digital lenders (the DCP framework), and this product fell squarely under them. The cost and delay of getting licensed was foreseeable.</p>
@@ -270,7 +288,7 @@
         </div></div>
       </div>
 
-      <div class="flag">
+      <div class="flag" id="flag-5">
         <div class="flag-head"><span class="flag-dot dot-amber"></span><span class="flag-q">The team and the terms</span><span class="flag-tag amber">Amber</span><span class="flag-toggle">+</span></div>
         <div class="flag-body"><div class="flag-inner">
           <p class="known"><b>Known in 2022:</b> the founders knew the market. But the ownership split and the terms of the debt were never disclosed. That missing information is the concern, not the people.</p>
@@ -278,7 +296,7 @@
         </div></div>
       </div>
 
-      <div class="flag">
+      <div class="flag" id="flag-6">
         <div class="flag-head"><span class="flag-dot dot-green"></span><span class="flag-q">Whether the market was real</span><span class="flag-tag green">Green</span><span class="flag-toggle">+</span></div>
         <div class="flag-body"><div class="flag-inner">
           <p class="known"><b>Known in 2022:</b> the demand was real. Plenty of shoppers wanted to buy now and pay later. That part was never in doubt.</p>
@@ -369,5 +387,6 @@
   });
 </script>
 
+<script src="/gon-kit.js" defer></script>
 </body>
 </html>
