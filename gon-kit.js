@@ -1,5 +1,6 @@
 /* GON visual kit v1 (29 December 2026).
-   1. A scorecard link opens the matching flag drop-down and scrolls to it.
+   1. A scorecard link opens the matching flag drop-down, scrolls to it and sends a
+      GA4 event (scorecard_click, with the dimension) when the GA4 tag is on the page.
    2. Flag headers on older pages get keyboard access (Enter or Space).
    3. Chart marks with a data-tip attribute show a tooltip on hover or keyboard focus. */
 (function () {
@@ -12,7 +13,13 @@
   }
   document.addEventListener('click', function (e) {
     var a = e.target.closest ? e.target.closest('.vk-scorecard a[href^="#"]') : null;
-    if (a) openTarget(a.getAttribute('href'));
+    if (a) {
+      openTarget(a.getAttribute('href'));
+      if (typeof window.gtag === 'function') {
+        var dim = a.querySelector('.vk-dim');
+        window.gtag('event', 'scorecard_click', { dimension: dim ? dim.textContent : '', page_path: location.pathname });
+      }
+    }
   });
   window.addEventListener('hashchange', function () { openTarget(location.hash); });
   if (location.hash) openTarget(location.hash);

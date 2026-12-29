@@ -46,6 +46,12 @@
 .vk-rag.amber{color:#7a5410;} .vk-rag.amber::before{background:var(--vk-amber);}
 .vk-rag.green{color:#1d4c38;} .vk-rag.green::before{background:var(--vk-green);}
 
+/* 1b. Flag line: a checklist result in one line, for cards and hubs */
+.vk-flagline{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin:2px 0 0;font-size:12.5px;}
+.vk-flagline .vk-rag{font-size:11px;}
+.vk-flagline-label{font-family:var(--vk-serif);font-style:italic;color:var(--vk-muted);}
+.vk-flagline-note{font-family:var(--vk-serif);font-style:italic;color:var(--vk-muted);}
+
 /* 2. Key numbers: three figures, each with its source */
 .vk-keynums{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0;padding:0;list-style:none;}
 .vk-keynums li{margin:0;background:var(--vk-card);border:1px solid var(--vk-rule);border-top:3px solid var(--vk-ink);padding:14px 16px;}
@@ -105,12 +111,13 @@
 .vk-chart figcaption{font-size:12.5px;font-style:italic;color:var(--vk-muted);line-height:1.5;margin-top:12px;}
 /* 5b. Bars: one value per labelled category, bars start at zero, values written next to them */
 .vk-bars{list-style:none;margin:4px 0 0;padding:0;}
-.vk-bars li{display:grid;grid-template-columns:78px minmax(0,1fr) 92px;gap:12px;align-items:center;margin:0;padding:7px 0;}
+.vk-bars li{display:grid;grid-template-columns:150px minmax(0,1fr) 92px;gap:12px;align-items:center;margin:0;padding:7px 0;}
 .vk-bar-label{font-family:var(--vk-serif-d);font-size:13px;font-weight:700;color:var(--vk-ink);}
 .vk-bar-track{position:relative;height:22px;border-left:1px solid #c2c2c2;}
 .vk-bar{position:absolute;left:0;top:2px;bottom:2px;border-radius:0 4px 4px 0;}
 .vk-bar.prior{background:var(--vk-ground);}
 .vk-bar.now{background:var(--vk-accent);}
+.vk-bar.range{border-radius:4px;}
 .vk-bar-value{font-size:14px;color:var(--vk-body);font-variant-numeric:tabular-nums;}
 .vk-figure .vk-bars [data-tip]{cursor:help;}
 
@@ -153,6 +160,8 @@ details.vk-flag > summary:focus-visible{outline:2px solid var(--vk-accent);outli
   .vk-table td{display:block;border-top:none;padding:2px 12px;}
   .vk-table td[data-col]::before{content:attr(data-col) ": ";font-family:var(--vk-serif-d);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--vk-muted);}
   .vk-figure,.vk-chart{padding:14px 12px 12px;}
+  .vk-bars li{grid-template-columns:minmax(0,1fr) 84px;row-gap:3px;}
+  .vk-bar-label{grid-column:1/-1;}
   .vk-flag-body{padding:2px 14px 16px;}
   details.vk-flag > summary{padding:13px 14px;gap:10px;}
 }

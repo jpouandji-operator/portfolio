@@ -140,6 +140,7 @@
     figure{margin:0 0 1.5rem;}
     figcaption{font-size:0.8rem;color:var(--muted);font-style:italic;margin-top:0.4rem;}
   </style>
+<link rel="stylesheet" href="/gon-kit.css"/>
 </head>
 <body>
 
@@ -189,9 +190,16 @@
     <h2>What the BEAC numbers are telling us about credit in CEMAC</h2>
 
     <p>To be fair to the banks, borrowing from the central bank is a normal part of managing their cash, and the BEAC puts the December demand down to exactly that. What is not normal is the size. <a href="https://africtelegraph.com/blog/marche-monetaire-cemac-1-096-milliards-fcfa-appeles-en-une-semaine/" target="_blank" rel="noopener">A usual week before summer 2024 was 250 to 600 billion FCFA</a>, and in July 2026, a few weeks after the BEAC cut its main rate to make credit cheaper for companies, <a href="https://cameroun24.net/article-amp/75233-cemac-les-banques-se-ruent-sur-680-milliards-fcfa-de-la-beac-le-secteur-prive-toujours-en-attente.html" target="_blank" rel="noopener">banks asked for 680 billion</a>, already a record at the time. Part of the money seems to go round in a loop, where a bank pledges government bonds to borrow from the BEAC and buys more government bonds with the cash, and at end-March 2026 <a href="https://africtelegraph.com/?p=82859" target="_blank" rel="noopener">net bank claims on CEMAC states were 83.5% of all credit</a> to the economy. Some of the December peak may be a calendar effect, since several states were raising money that month, and the latest credit figures for CEMAC are not out yet.</p>
-    <figure>
-      <img class="article-image" src="cemac-beac-liquidity-chart.png" alt="Bar chart of the liquidity CEMAC banks requested in one weekly BEAC operation: 250 to 600 billion FCFA in a usual week before summer 2024, 680 billion on 22 July 2026 and 1,096 billion on 1 December 2026, of which 850 billion was served." width="1200" height="628" loading="lazy" />
-      <figcaption>Liquidity requested in one weekly BEAC operation, billions of FCFA. Sources: BEAC data via Financial Afrik, Africtelegraph and Cameroun24.</figcaption>
+    <figure class="vk-figure" aria-labelledby="beac-fig-title">
+      <p class="vk-kicker">CEMAC money market, one weekly BEAC operation</p>
+      <p class="vk-title" id="beac-fig-title">CEMAC banks asked the BEAC for 1,096 billion FCFA in one week in December 2026, against 250 to 600 billion in a usual week before summer 2024</p>
+      <ul class="vk-bars">
+        <li><span class="vk-bar-label">Usual week, before summer 2024</span><span class="vk-bar-track"><span class="vk-bar prior range" style="left:22.81%;width:31.93%;" data-tip="250 to 600 billion FCFA requested in a usual week before summer 2024"></span></span><span class="vk-bar-value">250 to 600</span></li>
+        <li><span class="vk-bar-label">22 July 2026</span><span class="vk-bar-track"><span class="vk-bar prior" style="width:62.04%;" data-tip="680 billion FCFA requested on 22 July 2026, after the June rate cut"></span></span><span class="vk-bar-value">680</span></li>
+        <li><span class="vk-bar-label">1 December 2026, requested</span><span class="vk-bar-track"><span class="vk-bar now" style="width:100%;" data-tip="1,096 billion FCFA requested on 1 December 2026, a record"></span></span><span class="vk-bar-value">1,096</span></li>
+        <li><span class="vk-bar-label">1 December 2026, served</span><span class="vk-bar-track"><span class="vk-bar prior" style="width:77.55%;" data-tip="850 billion FCFA served on 1 December 2026"></span></span><span class="vk-bar-value">850</span></li>
+      </ul>
+      <figcaption>Liquidity requested in one weekly BEAC operation, billions of FCFA. The usual week before summer 2024 is shown as its range. Sources: BEAC data via Financial Afrik, Africtelegraph and Cameroun24.</figcaption>
     </figure>
 
     <p>Private credit in CEMAC is still growing (12.5% over the year to March 2026), so this is not a collapse. What it means for a company launching a product is more ordinary and more annoying: the state stays the preferred borrower, and what is left for companies comes short and expensive. In Cameroon, <a href="https://cameroun24.net/article-amp/74675-credit-bancaire-au-cameroun-pres-de-550-milliards-fcfa-envoles-en-un-an-malgre-une-hausse-des-emprunteurs.html" target="_blank" rel="noopener">banks lent about 550 billion FCFA less in early 2026</a> than a year earlier, 73% of it short-term, and <a href="https://www.capmad.com/article/credit-bancaire-les-pme-restent-penalisees-en-cemac" target="_blank" rel="noopener">the average effective lending rate in CEMAC was 10.99%</a> in the second quarter. The IMF's 2026 paper on Cameroon lists <a href="https://www.imf.org/-/media/files/publications/selected-issues-papers/2026/english/sipea2026030.pdf" target="_blank" rel="noopener">the state absorbing bank liquidity and crowding out private investment</a> among the reasons firms stay small.</p>
@@ -430,5 +438,6 @@
     <p>Jean-Philippe Ouandji | Growth Operator | Paris, France | 2026</p>
   </footer>
 
+<script src="/gon-kit.js" defer></script>
 </body>
 </html>
