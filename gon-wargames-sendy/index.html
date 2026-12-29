@@ -164,6 +164,7 @@
   .btn-primary{background:var(--accent);border-color:var(--accent);}
   @media (max-width:760px){ .saidwas,.score-row,.stat-row{grid-template-columns:1fr;} .verdict{flex-direction:column;align-items:flex-start;} }
 </style>
+<link rel="stylesheet" href="/gon-kit.css"/>
 </head>
 <body>
 
@@ -195,6 +196,24 @@
     <p>The January 2020 round was a sound bet on a genuinely asset-light business, correctly matched to its capital structure. The checklist run at funding does not flag this deal.
     <span class="asof">Verdict frozen on January 2020 inputs</span></p>
   </div>
+
+
+  <section class="vk-scorecard" aria-labelledby="score-title">
+    <div class="vk-scorecard-head">
+      <h2 id="score-title">The Africa IC Checklist on Sendy's Series B, January 2020</h2>
+      <p class="vk-tally"><b>0</b> red &middot; <b>2</b> amber &middot; <b>4</b> green at funding</p>
+    </div>
+    <ul class="vk-score-grid">
+      <li><a href="#flag-1"><span class="vk-dim">Capital structure</span><span class="vk-q">Is it funded the right way?</span><span class="vk-rag green">Green</span><span class="vk-why">Owned no vehicles; the equity funded software, people and expansion.</span></a></li>
+      <li><a href="#flag-2"><span class="vk-dim">Distribution economics</span><span class="vk-q">Can it reach customers profitably?</span><span class="vk-rag amber">Amber</span><span class="vk-why">Big-name freight clients; concentration and contracts undisclosed.</span></a></li>
+      <li><a href="#flag-3"><span class="vk-dim">Demand validation</span><span class="vk-q">Do people actually want it?</span><span class="vk-rag amber">Amber</span><span class="vk-why">Repeat use by merchants and drivers never published.</span></a></li>
+      <li><a href="#flag-4"><span class="vk-dim">Regulatory risk</span><span class="vk-q">What could regulators do to it?</span><span class="vk-rag green">Green</span><span class="vk-why">No licensing gate; road freight friction is a cost line.</span></a></li>
+      <li><a href="#flag-5"><span class="vk-dim">Team and governance</span><span class="vk-q">Can the team execute?</span><span class="vk-rag green">Green</span><span class="vk-why">Four co-founders, five years in, no adverse signal.</span></a></li>
+      <li><a href="#flag-6"><span class="vk-dim">Exit dynamics</span><span class="vk-q">Can investors get their money out?</span><span class="vk-rag green">Green</span><span class="vk-why">Too early to test; clean step-up rounds.</span></a></li>
+      <li class="vk-wide"><a href="#flag-7"><span class="vk-dim">Capital structure, re-tested November 2021</span><span class="vk-q">Does the business still match what was funded?</span><span class="vk-rag red">Red</span><span class="vk-why">A leased warehouse and held inventory, run on capital raised for an asset-light marketplace.</span></a></li>
+    </ul>
+    <p class="vk-note">Run on what was public in January 2020. The red comes from re-running one question at the November 2021 pivot. Select a dimension to read the evidence.</p>
+  </section>
 
   <div class="rules">
     <span class="rule-chip"><b>No hindsight.</b> Only what was public at each point in time.</span>
@@ -233,7 +252,7 @@
 
     <div class="flags" id="flags">
 
-      <div class="flag">
+      <div class="flag" id="flag-1">
         <div class="flag-head"><span class="flag-dot dot-green"></span><span class="flag-q">Capital structure</span><span class="flag-tag green">Green</span><span class="flag-toggle">+</span></div>
         <div class="flag-body"><div class="flag-inner">
           <p class="known"><b>Known in January 2020:</b> Sendy owned zero delivery vehicles. Every truck, motorcycle, and driver on the platform belonged to an independent operator paid on commission. The equity raised was being used to fund software, headcount, and market expansion - costs that scale with the business without creating fixed physical liabilities. This is the textbook match: an asset-light model funded with patient equity capital, not debt.</p>
@@ -242,7 +261,7 @@
         </div></div>
       </div>
 
-      <div class="flag">
+      <div class="flag" id="flag-2">
         <div class="flag-head"><span class="flag-dot dot-amber"></span><span class="flag-q">Distribution economics</span><span class="flag-tag amber">Amber</span><span class="flag-toggle">+</span></div>
         <div class="flag-body"><div class="flag-inner">
           <p class="known"><b>Known in January 2020:</b> Sendy's enterprise freight product ("Sendy Freight") already counted Unilever, Safaricom, DHL, Jumia, and Maersk as clients by the time of the Series B. Named enterprise relationships with recognizable multinationals are a real distribution signal in this market.</p>
@@ -251,16 +270,16 @@
         </div></div>
       </div>
 
-      <div class="flag">
+      <div class="flag" id="flag-3">
         <div class="flag-head"><span class="flag-dot dot-amber"></span><span class="flag-q">Demand validation</span><span class="flag-tag amber">Amber</span><span class="flag-toggle">+</span></div>
         <div class="flag-body"><div class="flag-inner">
           <p class="known"><b>Known in January 2020:</b> Competing directly with Lori Systems (digital freight matching) and indirectly with informal boda-boda courier networks that have operated in Nairobi for years without any app. Sendy's pitch to both merchants and drivers was efficiency and reliability over the informal alternative.</p>
-          <p class="ask"><b>IC question:</b> What is the actual repeat-usage rate among merchants and drivers, not just total transaction volume?</p>
+          <p class="ask"><b>IC question:</b> What is the actual repeat-usage rate among merchants and drivers, as opposed to total transaction volume?</p>
           <p class="research-note"><b>Research finding</b> Never publicly disclosed at any point in the company's life, at Series B or after.</p>
         </div></div>
       </div>
 
-      <div class="flag">
+      <div class="flag" id="flag-4">
         <div class="flag-head"><span class="flag-dot dot-green"></span><span class="flag-q">Regulatory risk</span><span class="flag-tag green">Green</span><span class="flag-toggle">+</span></div>
         <div class="flag-body"><div class="flag-inner">
           <p class="known"><b>Known in January 2020:</b> Freight-matching and last-mile courier services in Kenya were not subject to a licensing regime comparable to digital lending's DCP* framework. The real friction in Kenyan road freight is structural rather than a licensing gate - inconsistent county-level cess fees, weighbridge enforcement, and cabotage restrictions on cross-border haulage - a persistent cost drag, not an existential approval risk.</p>
@@ -269,7 +288,7 @@
         </div></div>
       </div>
 
-      <div class="flag">
+      <div class="flag" id="flag-5">
         <div class="flag-head"><span class="flag-dot dot-green"></span><span class="flag-q">Team and governance</span><span class="flag-tag green">Green</span><span class="flag-toggle">+</span></div>
         <div class="flag-body"><div class="flag-inner">
           <p class="known"><b>Known in January 2020:</b> Four co-founders with five years of operating history at this point, an existing enterprise client roster, and no adverse public signal on culture or leadership. A later 2021 employee review from Kampala describes the business model, technology, and culture positively - consistent with a genuinely healthy operating environment at this stage, not a company already under strain.</p>
@@ -277,7 +296,7 @@
         </div></div>
       </div>
 
-      <div class="flag">
+      <div class="flag" id="flag-6">
         <div class="flag-head"><span class="flag-dot dot-green"></span><span class="flag-q">Exit dynamics</span><span class="flag-tag green">Green</span><span class="flag-toggle">+</span></div>
         <div class="flag-body"><div class="flag-inner">
           <p class="known"><b>Known in January 2020:</b> Too early to assess meaningfully at Series B stage for a five-year-old company with a clean cap table history (seed, seed extension, Series A, now Series B, each a reasonable step up). Nothing in the public record suggests exit pressure or a forced-timeline dynamic.</p>
@@ -345,7 +364,7 @@
 
   <section class="block body">
     <div class="flags">
-      <div class="flag open">
+      <div class="flag open" id="flag-7">
         <div class="flag-head"><span class="flag-dot dot-red"></span><span class="flag-q">Capital structure, re-tested November 2021</span><span class="flag-tag red">Red</span><span class="flag-toggle">+</span></div>
         <div class="flag-body"><div class="flag-inner">
           <p class="known"><b>What changed:</b> A warehouse lease is a multi-year fixed obligation. Holding merchant inventory carries working-capital and spoilage risk a commission marketplace never had. Fulfillment staff, pick-and-pack operations, and inventory systems are ongoing operating costs that don't disappear if volume dips - unlike a marketplace's commission model, where costs scale down automatically with lower transaction volume. Sendy took on this fixed-cost structure using equity that had been raised, priced, and sized for a business that carried none of it.</p>
@@ -376,7 +395,7 @@
 
   <section class="block body">
     <h2>Would the checklist have added value?</h2>
-    <p class="sub">I had no stake in this company and no inside information. The question that matters: would a checklist, applied not just at funding but re-applied at the moment of strategic change, have surfaced the risk in time to matter?</p>
+    <p class="sub">I had no stake in this company and no inside information. The question that matters: would a checklist, applied at funding and re-applied at the moment of strategic change, have surfaced the risk in time to matter?</p>
     <div class="score">
       <div class="score-row"><div class="score-head">What the checklist would have flagged</div><div class="score-head">What happened</div></div>
       <div class="score-row">
@@ -391,7 +410,7 @@
     <div class="honesty">
       <h3 class="label">What the checklist could not see</h3>
       <p>The exact internal decision date for the fulfillment pivot was never made public - only the November 2021 launch, which necessarily came after months of lease negotiation, hiring, and inventory-system build-out. Distribution concentration (how much of Sendy Freight's revenue depended on its three or four largest enterprise clients) and repeat-usage rates were never disclosed at any point in the company's life, at Series B or after.</p>
-      <p>Governance and regulatory signals were both genuinely clean throughout - this is not a story about a bad team or a hidden compliance problem. It is narrowly and specifically a capital structure story.</p>
+      <p>Governance and regulatory signals were both genuinely clean throughout, so this is a capital structure story, narrowly and specifically, rather than a story about a bad team or a hidden compliance problem.</p>
     </div>
   </section>
 
@@ -403,7 +422,7 @@
       <p>What actually gives a flag like this teeth, in standard institutional practice:</p>
       <ul>
         <li><b>Reserved matters</b> - a material change to the business's capital-intensity (a warehouse lease above some threshold, a shift into inventory-holding) requiring board approval before execution, not disclosure after.</li>
-        <li><b>A monitoring cadence tied to the original thesis</b>, not just general financials - something like capex-as-a-share-of-revenue, or an explicit asset-light ratio, reported quarterly, so drift shows up as a number crossing a line rather than a narrative someone has to notice on their own.</li>
+        <li><b>A monitoring cadence tied to the original thesis</b>, on top of general financials - something like capex-as-a-share-of-revenue, or an explicit asset-light ratio, reported quarterly, so drift shows up as a number crossing a line rather than a narrative someone has to notice on their own.</li>
         <li><b>Milestone-based capital release</b> rather than a single lump sum, making it structurally harder to redeploy a full Series B balance into a different business model without a separate conversation.</li>
       </ul>
       <p>None of these existed here, as far as the public record shows. The board that funded an asset-light marketplace in January 2020 does not appear to have had a mechanism requiring it to re-approve the business it was actually funding by November 2021.</p>
@@ -465,5 +484,6 @@
   });
 </script>
 
+<script src="/gon-kit.js" defer></script>
 </body>
 </html>

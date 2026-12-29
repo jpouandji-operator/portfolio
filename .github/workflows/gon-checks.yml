@@ -2,8 +2,10 @@ name: GON checks
 
 # Runs the GON pre-publish checks (claude/tools/gon_checks.py in the GON project)
 # on every page a pull request adds or changes. FAIL items (non-ASCII characters,
-# em or en dashes, voice guide phrases) turn the check red; REVIEW items
-# (on paper or on the ground, short-sentence runs) are listed for JP to judge.
+# em or en dashes, voice guide phrases) that the pull request adds turn the
+# check red; LEGACY items (already in the page before the change) and REVIEW
+# items (on paper or on the ground, short-sentence runs, the visuals rule,
+# alt text) are listed for JP to judge.
 # Results appear in the pull request's Checks tab, under the job summary.
 
 on:
@@ -29,14 +31,14 @@ jobs:
             exit 0
           fi
           set +e
-          python3 .github/scripts/gon_checks.py $(cat changed.txt) > report.txt
+          python3 .github/scripts/gon_checks.py --base-ref "${{ github.event.pull_request.base.sha }}" $(cat changed.txt) > report.txt
           status=$?
           set -e
           cat report.txt
           {
             echo "## GON checks"
             echo
-            echo "FAIL must be fixed before merging. REVIEW is for JP to judge."
+            echo "FAIL must be fixed before merging. LEGACY and REVIEW are for JP to judge."
             echo
             echo '```'
             cat report.txt

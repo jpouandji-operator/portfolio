@@ -2,7 +2,7 @@
 """GON pre-publish checks.
 
 Usage:
-    python3 gon_checks.py PAGE.html [PAGE2.html ...] [--only ground|voice|chars]
+    python3 gon_checks.py PAGE.html [PAGE2.html ...] [--only ground|voice|chars|visuals] [--base-ref GITREF]
 
 Runs on a GON article (HTML) or a draft (Markdown / plain text) and prints:
 
@@ -10,7 +10,9 @@ Runs on a GON article (HTML) or a draft (Markdown / plain text) and prints:
           em or en dashes, voice guide banned phrases).
   REVIEW  a person decides (a regulation's effect stated without intent
           or hedge words; runs of short sentences; a page that never says
-          what happens on the ground).
+          what happens on the ground; a long HTML page with no working
+          visual, or one per more than 2,000 words; image alt text that
+          reads as a keyword list or is missing).
 
 The on-paper / on-the-ground check comes from the GON Voice Guide v1,
 section 2 point 11 and section 6 point 8 (JP, 29 Dec 2026: "this is the
@@ -18,6 +20,10 @@ point of GON. To be able to show the difference between 'on paper' and
 'on the ground'"). It is a screen, not a judge: it finds candidate
 sentences and Claude or JP decides whether each one states an intention
 as if it were the outcome.
+
+With --base-ref REF (a git commit), a FAIL the same page already had at REF is
+reported as LEGACY and does not fail the run: a pull request is judged on what
+it adds, and older problems stay listed for a separate decision.
 
 Exit code 1 if any FAIL, else 0. Standard library only.
 """
@@ -270,8 +276,97 @@ def check(path, only=None):
         if fr_reg and not fr_ground:
             reviews.append((0, "the French En bref covers a regulation but says nothing about its application sur le terrain"))
 
+    if only in (None, "visuals") and path.lower().endswith((".html", ".htm")):
+        reviews.extend(check_visuals(raw, blocks))
+
     return fails, reviews, dict(reg_blocks=reg_blocks, intent_sentences=paper_hits, ground_blocks=ground_hits)
 
+
+# ---------------------------------------------------------------- visuals
+# GON visuals rule (JP, 29 Dec 2026): every visual carries a number, a date or
+# a structure, or it does not go in. A long article with no working visual,
+# or with one per more than 2,000 words, goes to review. Header images and
+# the author photo are decoration and do not count. Charts are built in HTML
+# or SVG so the numbers stay readable by search engines and AI tools; an
+# image's alt text says what it shows, not a list of keywords.
+
+CONTAINERS = {"stat-row", "timeline", "saidwas", "score", "flags"}
+VK = re.compile(r"^vk-(scorecard|keynums|paper|timeline|chart)$")
+STOP = {"a", "an", "the", "of", "to", "in", "on", "at", "is", "are", "was", "were", "and", "or", "for",
+        "from", "with", "by", "as", "vs", "versus", "into", "after", "before", "between", "shows",
+        "showing", "how", "what", "where", "when", "that", "which", "its", "their", "his", "her"}
+VISUAL_MIN_WORDS = 1500
+WORDS_PER_VISUAL = 2000
+DECOR = re.compile(r"header|author-photo|og-image|logo|favicon", re.I)
+
+
+class Visuals(HTMLParser):
+    """Counts working visuals once each (a figure holding an svg counts once)."""
+
+    VOID = {"img", "br", "hr", "meta", "link", "input", "source"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.count = 0
+        self.root = None      # [tag, depth] of the visual we are inside
+        self.skip = 0
+        self.imgs = []        # (line, src, alt or None)
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag in ("script", "style", "head"):
+            self.skip += 1
+            return
+        if self.skip:
+            return
+        if tag == "img":
+            src = a.get("src") or ""
+            self.imgs.append((self.getpos()[0], src, a.get("alt")))
+            if self.root is None and not DECOR.search(src):
+                self.count += 1
+            return
+        if self.root is not None:
+            if tag == self.root[0] and tag not in self.VOID:
+                self.root[1] += 1
+            return
+        cls = set((a.get("class") or "").split())
+        if tag in ("figure", "table", "svg") or cls & CONTAINERS or any(VK.match(c) for c in cls):
+            self.count += 1
+            if tag not in self.VOID:
+                self.root = [tag, 1]
+
+    def handle_endtag(self, tag):
+        if tag in ("script", "style", "head"):
+            self.skip = max(0, self.skip - 1)
+            return
+        if self.root is not None and tag == self.root[0]:
+            self.root[1] -= 1
+            if self.root[1] == 0:
+                self.root = None
+
+
+def check_visuals(raw, blocks):
+    out = []
+    words_body = sum(words(b["text"]) for b in blocks
+                     if b["zone"] in ("body", "en-bref", "faq") and b["tag"] not in ("title", "meta-description"))
+    v = Visuals()
+    v.feed(raw)
+    for line, src, alt in v.imgs:
+        if alt is None:
+            out.append((line, "image with no alt text: " + src[:60]))
+            continue
+        toks = re.findall(r"[A-Za-z0-9'%$-]+", html.unescape(alt))
+        if len(toks) >= 7 and sum(t.lower() in STOP for t in toks) <= 1 and ":" not in alt:
+            out.append((line, 'alt text reads as a keyword list, say what the image shows: "%s"' % short(alt, None, 110)))
+    if words_body >= VISUAL_MIN_WORDS and v.count == 0:
+        out.append((0, "%d words and no chart, table, figure or working diagram (visuals rule)" % words_body))
+    elif v.count and words_body >= VISUAL_MIN_WORDS and words_body / v.count > WORDS_PER_VISUAL:
+        out.append((0, "%d words for %d working visual(s), one per %d words; the rule asks for one per %d at most"
+                    % (words_body, v.count, words_body // v.count, WORDS_PER_VISUAL)))
+    return out
+
+
+# ----------------------------------------------------------------
 
 def short(text, rx=None, width=150):
     if rx:
@@ -282,11 +377,35 @@ def short(text, rx=None, width=150):
     return text[:width] + ("..." if len(text) > width else "")
 
 
+def base_fails(path, ref, only):
+    """FAIL messages the same file already had at git ref (line numbers ignored)."""
+    import os
+    import subprocess
+    import tempfile
+    try:
+        old = subprocess.run(["git", "show", "%s:%s" % (ref, path)], capture_output=True, check=True).stdout
+    except Exception:
+        return set()          # new file: nothing is legacy
+    suffix = os.path.splitext(path)[1] or ".html"
+    with tempfile.NamedTemporaryFile("wb", suffix=suffix, delete=False) as t:
+        t.write(old)
+    try:
+        f, _, _ = check(t.name, only)
+    finally:
+        os.unlink(t.name)
+    return {m for _, m in f}
+
+
 def main(argv):
     only = None
+    base_ref = None
     if "--only" in argv:
         i = argv.index("--only")
         only = argv[i + 1]
+        argv = argv[:i] + argv[i + 2:]
+    if "--base-ref" in argv:
+        i = argv.index("--base-ref")
+        base_ref = argv[i + 1]
         argv = argv[:i] + argv[i + 2:]
     if not argv:
         print(__doc__)
@@ -294,17 +413,24 @@ def main(argv):
     any_fail = False
     for path in argv:
         fails, reviews, stats = check(path, only)
+        legacy = []
+        if base_ref:
+            old = base_fails(path, base_ref, only)
+            legacy = [(l, m) for l, m in fails if m in old]
+            fails = [(l, m) for l, m in fails if m not in old]
         print("=" * 78)
         print(path)
         print("regulation mentioned in %(reg_blocks)d blocks; %(intent_sentences)d effect sentences already framed as intent "
               "or hedged; %(ground_blocks)d blocks about what happens on the ground" % stats)
         for line, msg in fails:
             print("  FAIL    line %-5s %s" % (line or "-", msg))
+        for line, msg in legacy:
+            print("  LEGACY  line %-5s %s" % (line or "-", msg))
         for line, msg in reviews:
             print("  REVIEW  line %-5s %s" % (line or "-", msg))
-        if not fails and not reviews:
+        if not fails and not reviews and not legacy:
             print("  clean")
-        print("  %d FAIL, %d REVIEW" % (len(fails), len(reviews)))
+        print("  %d FAIL, %d REVIEW" % (len(fails), len(reviews)) + (", %d LEGACY (already in the page before this change)" % len(legacy) if base_ref else ""))
         any_fail = any_fail or bool(fails)
     return 1 if any_fail else 0
 
