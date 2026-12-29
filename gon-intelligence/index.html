@@ -4,8 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>GON Intelligence - African Private Capital</title>
-<meta name="description" content="Operator intelligence for Africa-focused VC and PE investors. Not a database. A point of view." />
-<link rel="canonical" href="https://jpouandji-operator.github.io/portfolio/gon-intelligence/" />
+<meta name="description" content="Operator intelligence for Africa-focused VC and PE investors, written from an operator's point of view." />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Growth Operator Notes" />
+<meta property="og:title" content="GON Intelligence - African Private Capital" />
+<meta property="og:description" content="Operator intelligence for Africa-focused VC and PE investors, written from an operator's point of view." />
+<meta property="og:url" content="https://jpouandji.com/gon-intelligence/" />
+<meta property="og:image" content="https://jpouandji.com/og-image.png" />
+<link rel="canonical" href="https://jpouandji.com/gon-intelligence/" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-CWB7VQ56XE"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());var gonInternal=(function(){try{var q=location.search;if(/[?&]gon_internal=1(&|$)/.test(q))localStorage.setItem('gon_internal','1');if(/[?&]gon_internal=0(&|$)/.test(q))localStorage.removeItem('gon_internal');return localStorage.getItem('gon_internal')==='1';}catch(e){return false;}})();if(gonInternal){gtag('set',{traffic_type:'internal'});}gtag('config','G-CWB7VQ56XE',gonInternal?{traffic_type:'internal'}:{});</script>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&display=swap" rel="stylesheet"/>
@@ -368,6 +374,8 @@ a:hover{opacity:0.7;}
 
 @media(max-width:600px){
   .main{padding:0 1rem 4rem;}
+  .search-input{min-width:0;padding:10px;}
+  .search-btn{padding:10px 12px;}
   .search-headline{font-size:1.2rem;}
   .header-nav{display:none;}
   .actions-row{gap:5px;}
@@ -384,7 +392,7 @@ a:hover{opacity:0.7;}
   <div class="header-row">
     <div>
       <h1><a href="https://jpouandji.com/" style="color:inherit;text-decoration:none;">GON Intelligence</a></h1>
-      <div class="header-sub">Growth Operator Notes &mdash; African Private Capital</div>
+      <div class="header-sub">Growth Operator Notes, African Private Capital</div>
     </div>
     <div style="display:flex;flex-direction:column;align-items:flex-end;gap:0.5rem;">
       <nav class="header-nav">
@@ -530,7 +538,7 @@ a:hover{opacity:0.7;}
 </div>
 
 <div class="footer">
-  <span>GON Intelligence &mdash; Growth Operator Notes</span>
+  <span>GON Intelligence, Growth Operator Notes</span>
   <span><a href="mailto:jpouandji@gmail.com" style="border:none;color:var(--muted);">jpouandji@gmail.com</a></span>
 </div>
 
@@ -2089,7 +2097,7 @@ function renderBrief(brief,geo,sector,confidence,directCount,adjacentCount,label
   const noConflict=/^No conflict was detected/i.test(conflictText.trim());
   document.getElementById('briefContainer').innerHTML=`
     <div class="brief-block">
-      <div class="brief-eyebrow">Operator brief &mdash; ${geo}${sector&&sector!=='this sector'?' / '+sector:''}</div>
+      <div class="brief-eyebrow">Operator brief: ${geo}${sector&&sector!=='this sector'?' / '+sector:''}</div>
 
       ${calibrationStrip(R,directCount)}
 
@@ -2980,7 +2988,7 @@ function generateFullBrief(){
     });
   }
 
-  text+=`${'='.repeat(50)}\nGON Intelligence - Growth Operator Notes\njpouandji@gmail.com\njpouandji-operator.github.io/portfolio/gon-intelligence/\n\nOperator-sourced intelligence. Not investment advice.`;
+  text+=`${'='.repeat(50)}\nGON Intelligence - Growth Operator Notes\njpouandji@gmail.com\njpouandji.com/gon-intelligence/\n\nOperator-sourced intelligence. Not investment advice.`;
   return text;
 }
 
@@ -3023,7 +3031,7 @@ ${currentResults.map(r=>{const f=r.fields;return`<div class="signal">
 <div>${(f['Value']||'').substring(0,200)}</div>
 ${f['IC Checklist Implication']?`<div class="q">Ask: ${f['IC Checklist Implication']}</div>`:''}
 </div>`;}).join('')}`:''}
-<div class="footer">GON Intelligence &mdash; Growth Operator Notes &mdash; jpouandji@gmail.com<br>Not investment advice. Operator-sourced intelligence.</div>
+<div class="footer">GON Intelligence &middot; Growth Operator Notes &middot; jpouandji@gmail.com<br>Not investment advice. Operator-sourced intelligence.</div>
 </body></html>`);
   win.document.close();
   setTimeout(()=>win.print(),500);

@@ -447,7 +447,7 @@ function offlineHTML(title,body){
 function render(){
   var recs=state.records, zone=el('resultZone');
   if(!recs.length){
-    zone.innerHTML='<div class="state-box"><div class="icon">&mdash;</div><h4>Nothing in the database on this combination yet.</h4><p>These parameters return no matching records. Rather than generate a plausible answer from general knowledge, the tool returns nothing and logs the gap.</p><div class="sub">Added to the research queue. If it matters to a live deal, say so and it moves up.</div></div>';
+    zone.innerHTML='<div class="state-box"><div class="icon">0</div><h4>Nothing in the database on this combination yet.</h4><p>These parameters return no matching records. Rather than generate a plausible answer from general knowledge, the tool returns nothing and logs the gap.</p><div class="sub">Added to the research queue. If it matters to a live deal, say so and it moves up.</div></div>';
     return;
   }
   var exact=recs.filter(isExact), adj=recs.filter(function(r){return !isExact(r);});
@@ -533,7 +533,7 @@ function makeBrief(){
   var exact=recs.filter(isExact);
   var lead=exact[0]||recs[0];
   var h='<div class="doc"><div class="doc-head"><div class="doc-brand">Growth Operator Notes &middot; Diligence Brief</div>'+
-    '<h2>'+esc((DIMS[state.dim]||state.dim))+' &mdash; '+esc(mk)+' '+esc(state.sector.split(' /')[0].toLowerCase())+'</h2>'+
+    '<h2>'+esc((DIMS[state.dim]||state.dim))+': '+esc(mk)+' '+esc(state.sector.split(' /')[0].toLowerCase())+'</h2>'+
     '<div class="doc-meta"><span>Generated '+new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'})+'</span><span>&middot;</span><span>'+recs.length+' source records</span></div></div><div class="doc-body">';
   h+='<div class="doc-sec"><div class="doc-label">Finding</div><div class="finding"><p>'+esc((lead&&(lead['Operator Note']||lead.Value)||'No lead record available.').slice(0,400))+'</p></div></div>';
   h+='<div class="doc-sec"><div class="doc-label">What the record shows</div>';

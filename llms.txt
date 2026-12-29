@@ -1,0 +1,49 @@
+# Growth Operator Notes
+
+> Growth Operator Notes (GON) is operator intelligence for Africa-focused investors and partnership teams, written by Jean-Philippe Ouandji, a Paris-based growth and product marketer with 12 years in Francophone Africa, at MTN, AFG Bank Cameroun (formerly Banque Atlantique) and Orange, across payments, telecom and media.
+
+GON publishes four kinds of work: analysis articles on the structural reasons behind market moves in African telecom, payments, fintech, media and energy; War Games retrospectives that score a past funding round with the Africa IC Checklist using only what was public at the time, then compare with what happened; go-to-market teardowns of B2B software companies; and free tools. Each piece separates what a rule or a plan says (on paper) from what happens in the market (on the ground). Figures are dated and sourced on each page.
+
+Contact: jpouandji@gmail.com. LinkedIn: https://www.linkedin.com/in/jean-philippe-ouandji/. GON on LinkedIn: https://www.linkedin.com/company/growth-operator-notes/.
+
+## Analysis
+
+- [The DRC is taking dollar cash out of its shops in April 2027, and mobile money will feel it first](https://jpouandji.com/drc-dollar-cash-ban-mobile-money-stablecoins/): the DRC bans cash payments in dollars from 9 April 2027; $8.5bn of dollar cash imported in 2025 against a $1.5bn rise in deposits; mobile money, the Congolese franc and stablecoins (December 2026).
+- [With CEMAC banks borrowing at record levels, launching a product in Cameroon is going to get harder](https://jpouandji.com/market-entry-cameroon-cemac-bank-credit/): market entry in Cameroon and CEMAC; banks asked the BEAC for 1,096 billion FCFA in one week in December 2026, a record since 1994 (December 2026).
+- [The BCEAO Blinked. Wave Didn't Move.](https://jpouandji.com/bceao-pi-spi-wave-regulatory-navigation-africa/): the WAEMU instant payment system PI-SPI, its interoperability deadline and Wave's regulatory navigation (July 2026, updated December 2026).
+- [IFC Deployed $14.2B Into Africa Last Year. Most Founders Are Knocking on the Wrong Door.](https://jpouandji.com/ifc-africa-investment-access/): the four ways into IFC financing for African companies (July 2026).
+- [The World Bank Put $26 Billion Into Africa Last Year. Most Founders Have No Idea How to Touch Any of It.](https://jpouandji.com/world-bank-tenders-africa-distribution/): World Bank procurement and consulting tenders as a route for African startups (July 2026).
+- [Canal+ Did Not Buy a Media Company. They Bought an Obligation to Overshoot the Market.](https://jpouandji.com/canal-multichoice-platform-economics-africa/): the $3.2B Canal+ acquisition of MultiChoice, Showmax and platform economics in African pay TV (March 2026).
+- [AI in Africa: The Three Sectors Where the Moat Is Already Being Built](https://jpouandji.com/ai-africa-platform-economics/): agriculture data, behavioural credit and AI-augmented expert delivery (March 2026).
+- [Africa Already Won the Stablecoin Race. Nobody Told the VCs.](https://jpouandji.com/stablecoins-africa-fintech-infrastructure/): stablecoins as cross-border payment rails and the off-ramp moat (March 2026).
+- [MTN Just Became an Energy Company. Does Your Portfolio Know?](https://jpouandji.com/mtn-ihs-towers-energy-africa/): MTN's $6.2B move on IHS Towers and tower energy economics (February 2026).
+- [Beyond the Map: What Airtel's Pivot Tells Us About the New Rules of Growth](https://jpouandji.com/airtel-infrastructure-pivot/): Airtel Africa's shift from market count to infrastructure depth (February 2026).
+- [The Death of the "Amazon of Africa" Label](https://jpouandji.com/jumia-pudo-ecommerce-africa/): Jumia's pickup station network and fulfilment unit economics (February 2026, updated December 2026).
+- [VAS and Telcos: What We Got Wrong](https://jpouandji.com/vas-telcos-investment-delegation/): value-added services in African telecoms and the investment-delegation model, from an operator's inside view (January 2026).
+
+## War Games retrospectives
+
+- [Retrospectives hub](https://jpouandji.com/retrospectives/): the method and the scores of each case.
+- [Copia Global: What the Africa IC Checklist Would Have Flagged Before the Series C](https://jpouandji.com/copia-global-war-games-retrospective/): two reds, three ambers, one green.
+- [A Lending Company Raised $15.4M and Spent It Like a Software Startup](https://jpouandji.com/gon-wargames-lipalater/): Lipa Later, a buy now, pay later lender; two reds, three ambers, one green.
+- [Sendy Raised $20M as a Marketplace. It Died as a Warehouse Company.](https://jpouandji.com/gon-wargames-sendy/): Sendy's Series B; 22 months from funding to a different business.
+- [Wave Raised $200M While Fighting Orange Over Airtime. The Checklist Would Have Said Yes Anyway.](https://jpouandji.com/gon-wargames-wave/): zero reds, three ambers; the series' first success case.
+
+## Teardowns (B2B software go-to-market)
+
+- [Teardowns hub](https://jpouandji.com/teardowns/): pricing and positioning promises tested against Capterra, Trustpilot and G2 reviews.
+- [Lucca](https://jpouandji.com/teardowns/lucca-pricing-promises/): modular HR software pricing and renewal.
+- [LumApps](https://jpouandji.com/teardowns/lumapps-enterprise-selling/): enterprise selling and the gap between renewal and day-to-day satisfaction.
+- [Payplug](https://jpouandji.com/teardowns/payplug-acquisition-gap/): the handoff between acquisition and sales after a demo request.
+- [Pluxee](https://jpouandji.com/teardowns/pluxee-world-of-opportunities/): employee benefits activation.
+- [Sociabble](https://jpouandji.com/teardowns/sociabble-feature-portfolio/): a feature portfolio with no snag point found.
+- [DiliTrust](https://jpouandji.com/teardowns/dilitrust-proof-further-down/): legal tech positioning, leading with AI while the best proof sits further down the page.
+
+## Tools
+
+- [Africa IC Checklist](https://jpouandji.com/africa-ic-checklist/): a free pre-investment committee pressure test for Africa-focused VC and PE investors across six dimensions: distribution economics, capital structure, demand validation, regulatory environment, team and governance, and exit dynamics.
+- [Tools hub](https://jpouandji.com/tools/)
+
+## About
+
+- [About Jean-Philippe Ouandji](https://jpouandji.com/about/): background, experience, education and contact.
