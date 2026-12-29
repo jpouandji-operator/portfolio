@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>GON — UTM Link Generator</title>
+  <meta name="robots" content="noindex, nofollow">
+  <title>GON UTM Link Generator</title>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=IBM+Plex+Mono:wght@400;500&family=Georgia&display=swap" rel="stylesheet"/>
   <style>
     :root {
@@ -325,7 +326,7 @@
 
     <div class="masthead">
       <h1>Growth Operator Notes</h1>
-      <p class="kicker">UTM Link Generator — Portfolio Tracking Tool</p>
+      <p class="kicker">UTM Link Generator: Portfolio Tracking Tool</p>
     </div>
 
     <!-- BASE URL -->
@@ -333,18 +334,40 @@
       <div class="section-label">Destination</div>
       <label for="base-url">Base URL</label>
       <select id="base-url">
-        <option value="https://jpouandji-operator.github.io/portfolio/">Portfolio — Homepage</option>
-        <option value="https://jpouandji-operator.github.io/portfolio/#airtel">Article — Airtel Infrastructure Pivot</option>
-        <option value="https://jpouandji-operator.github.io/portfolio/#jumia">Article — Jumia / PUDO Network</option>
-        <option value="https://jpouandji-operator.github.io/portfolio/#vas">Article — VAS & Telcos</option>
-        <option value="https://jpouandji-operator.github.io/portfolio/#mtn">Article — MTN / IHS Towers</option>
+        <option value="https://jpouandji.com/">Homepage</option>
+        <option value="https://jpouandji.com/about/">About</option>
+        <option value="https://jpouandji.com/africa-ic-checklist/">Tool - Africa IC Checklist</option>
+        <option value="https://jpouandji.com/drc-dollar-cash-ban-mobile-money-stablecoins/">Article - DRC dollar cash ban</option>
+        <option value="https://jpouandji.com/market-entry-cameroon-cemac-bank-credit/">Article - Cameroon and CEMAC bank credit</option>
+        <option value="https://jpouandji.com/bceao-pi-spi-wave-regulatory-navigation-africa/">Article - BCEAO, PI-SPI and Wave</option>
+        <option value="https://jpouandji.com/ifc-africa-investment-access/">Article - IFC in Africa</option>
+        <option value="https://jpouandji.com/canal-multichoice-platform-economics-africa/">Article - Canal+ and MultiChoice</option>
+        <option value="https://jpouandji.com/ai-africa-platform-economics/">Article - AI in Africa</option>
+        <option value="https://jpouandji.com/stablecoins-africa-fintech-infrastructure/">Article - Stablecoins in Africa</option>
+        <option value="https://jpouandji.com/mtn-ihs-towers-energy-africa/">Article - MTN and IHS Towers</option>
+        <option value="https://jpouandji.com/world-bank-tenders-africa-distribution/">Article - World Bank tenders</option>
+        <option value="https://jpouandji.com/jumia-pudo-ecommerce-africa/">Article - Jumia pickup network</option>
+        <option value="https://jpouandji.com/airtel-infrastructure-pivot/">Article - Airtel infrastructure pivot</option>
+        <option value="https://jpouandji.com/vas-telcos-investment-delegation/">Article - VAS and telcos</option>
+        <option value="https://jpouandji.com/retrospectives/">Retrospectives hub</option>
+        <option value="https://jpouandji.com/copia-global-war-games-retrospective/">Retrospective - Copia Global</option>
+        <option value="https://jpouandji.com/gon-wargames-lipalater/">Retrospective - Lipa Later</option>
+        <option value="https://jpouandji.com/gon-wargames-sendy/">Retrospective - Sendy</option>
+        <option value="https://jpouandji.com/gon-wargames-wave/">Retrospective - Wave</option>
+        <option value="https://jpouandji.com/teardowns/">Teardowns hub</option>
+        <option value="https://jpouandji.com/teardowns/lucca-pricing-promises/">Teardown - Lucca</option>
+        <option value="https://jpouandji.com/teardowns/lumapps-enterprise-selling/">Teardown - LumApps</option>
+        <option value="https://jpouandji.com/teardowns/payplug-acquisition-gap/">Teardown - Payplug</option>
+        <option value="https://jpouandji.com/teardowns/pluxee-world-of-opportunities/">Teardown - Pluxee</option>
+        <option value="https://jpouandji.com/teardowns/sociabble-feature-portfolio/">Teardown - Sociabble</option>
+        <option value="https://jpouandji.com/teardowns/dilitrust-proof-further-down/">Teardown - DiliTrust</option>
         <option value="custom">Custom URL...</option>
       </select>
     </div>
 
     <div class="field-group" id="custom-url-group" style="display:none;">
       <label for="custom-url">Custom URL</label>
-      <input type="text" id="custom-url" placeholder="https://jpouandji-operator.github.io/portfolio/#article" />
+      <input type="text" id="custom-url" placeholder="https://jpouandji.com/your-page/" />
     </div>
 
     <hr class="divider" />
@@ -387,12 +410,12 @@
     </div>
 
     <div class="field-group">
-      <label for="utm-campaign">Campaign — Contact or Context</label>
+      <label for="utm-campaign">Campaign: Contact or Context</label>
       <input type="text" id="utm-campaign" placeholder="e.g. arnaud_floris or africa_forward_webinar" />
     </div>
 
     <div class="field-group">
-      <label for="utm-content">Content Tag — Optional</label>
+      <label for="utm-content">Content Tag (optional)</label>
       <input type="text" id="utm-content" placeholder="e.g. follow_up_1 or first_message" />
     </div>
 
@@ -544,7 +567,7 @@
       list.innerHTML = history.map((item, i) =>
         `<div class="history-item">
           <div>
-            <div class="history-meta">${item.timestamp} — ${item.campaign}</div>
+            <div class="history-meta">${item.timestamp} - ${item.campaign}</div>
             <div class="history-url">${item.url}</div>
           </div>
           <button class="history-copy" onclick="copyHistoryItem('${item.url}')">Copy</button>

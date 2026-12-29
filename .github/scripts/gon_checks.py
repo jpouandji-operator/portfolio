@@ -139,7 +139,9 @@ def words(s):
 
 BANNED = [
     (r"\bnot just\b", "not just"),
-    (r"\bis not\b[^.]{0,80}[.:;]\s*it(?:'s| is)\b", "is not ... it is"),
+    # "X is not A. It is B." in any tense and with it/that/this/they, also across a dash or a quoted question
+    (r"\b(is|was|are|were)\s+(?:not|never)\b[^.!?]{0,80}(?:[.:;?!][\"']?|\s-)\s*(?:it|that|this|they)\s+\1\b", "is not ... it is"),
+    (r"\b(?:is|was|are)n't\b[^.!?]{0,80}(?:[.:;?!][\"']?|\s-)\s*(?:it|that|this|they)(?:'s|'re)\b", "isn't ... it's"),
     (r"\bRead that\b", "Read that"),
     (r"\bHere is\b", "Here is"),
     (r"\bLet me\b", "Let me"),

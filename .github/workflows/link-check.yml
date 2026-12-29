@@ -1,0 +1,42 @@
+# Weekly check of every outbound link on the site.
+# If a link is dead, it opens an issue in this repository listing the pages and links.
+# Runs every Monday at 05:17 UTC, and on demand from the Actions tab (Run workflow).
+# Sites that block bots (403) or rate-limit (429) are counted as alive, and LinkedIn
+# is skipped because it answers every bot with an error.
+name: Link check
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check links
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          fail: false
+          args: >-
+            --no-progress
+            --scheme https --scheme http
+            --max-retries 3 --timeout 30
+            --accept '200..=299,403,429'
+            --exclude 'linkedin\.com'
+            --exclude-path .gon
+            './**/*.html'
+
+      - name: Open an issue if links are dead
+        if: steps.lychee.outputs.exit_code != 0
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: "Link check: dead links found"
+          content-filepath: ./lychee/out.md
